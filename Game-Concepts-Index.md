@@ -1,0 +1,1 @@
+Placeholder reference page for the Game Concepts section, though we probably want to define our own lists of concepts rather than rewriting the Civilopedia's list.
