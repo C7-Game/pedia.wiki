@@ -5,13 +5,13 @@ This is the Main Index page for the C7 Pedia Wiki.
 See these pages for links to the index pages for individual categories of entry.
 
 * [Nations](https://github.com/C7-Game/pedia/wiki/Nations-Index)
-* Technologies
-* World Wonders
-* Small Wonders
-* City Improvements
-* Governments
+* [Technologies](https://github.com/C7-Game/pedia/wiki/Technologies-Index)
+* [World Wonders](https://github.com/C7-Game/pedia/wiki/World-Wonders-Index)
+* [Small Wonders](https://github.com/C7-Game/pedia/wiki/Small-Wonders-Index)
+* [City Improvements](https://github.com/C7-Game/pedia/wiki/City-Improvements-Index)
+* [Governments](https://github.com/C7-Game/pedia/wiki/Governments-Index)
 * [Units](https://github.com/C7-Game/pedia/wiki/Units-Index)
-* Worker Actions
-* Terrain
-* Resources
-* Game Concepts
+* [Worker Actions](https://github.com/C7-Game/pedia/wiki/Worker-Actions-Index)
+* [Terrain](https://github.com/C7-Game/pedia/wiki/Terrain-Index)
+* [Resources](https://github.com/C7-Game/pedia/wiki/Resources-Index)
+* [Game Concepts](https://github.com/C7-Game/pedia/wiki/Game-Concepts-Index)
