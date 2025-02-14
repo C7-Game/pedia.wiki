@@ -1,7 +1,43 @@
 Reference page with links to the entries for individual nations. If you write an entry for a nation, add the link here.
 
-* America
-* Arabia
+**America**
+
+_Traits:_  Expansionist & Industrious
+
+_Starting Technologies:_  Pottery & Masonry 
+
+The United States of America originated from a handful of British Colonies in the 15th Century. It was the pioneering European colonial group to declare independence from the “Old World,” establishing its foundation on Classical Republicanism and English Common Law. 
+Early American History is defined by aggressive territorial expansion, self-cultural development, and industrialization. The late 18th century to the American Civil War was the time of manifest destiny. By 1860, the young republic stretched from New York in the East to San Francisco in the West, from Chicago in the North to New Orleans in the South. 
+Following the American Civil War, the United States progressed forward with the abolition of slavery, and rapid industrialization, and, within two generations, began serious international commitments in both The Great War and World War II. America developed militarily and economically as a World SuperPower from 1880 to 1945.
+
+Following the end of WWII, the United States took on the position of Supreme Maritime Hegemony in its global rivalry with the Soviet Union for dominance as the sole World Superpower. Throughout the Cold War, Americans deeply reflected their founding principles, effectively navigating the cultural, ethical, and political challenges posed by the American Civil Rights Movement. Additionally, the U.S. triumphed in the Space Race in July 1969. 
+With the Collapse of the Soviet Union in 1989, the United States entered the new Millennium soaring on optimism. This “Golden Age” was to be short-lived. The American sense of superiority was challenged in the East by a rising Communist China, in the quagmire of Middle Eastern politics and its lucrative resource opportunities, and by the unpredictable designs of the new Russian Federation.
+Can you see the Americans through the many centuries of peace and war? Will you hold the republic together through periods of economic boom and bust? Can you build a Civilization that can stand the test of time? 
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+**Arabia**
+
+
+_Traits:_ Religious & Expansionists
+
+_Starting Technologies:_ Pottery & Ceremonial Burial
+
+The earliest nomadic inhabitants of the Arabian Peninsula were pastoralists herding sheep, goats, and camels. Some Arabs did settle in cities along the coast and near desert oases where date and cereal agriculture occurred. The major source of wealth was in trade as Arab caravans transported spices, ivory, locally sourced incents, and gold across the Arabian desert from merchants arriving from India and China to the peninsula and the Horn of Africa bringing their goods to the markets of Europe, and the Eurasian Steppe. Arabs existed as mostly raiders and merchants throughout the long history of Antiquity.
+
+During the 7th century AD, Muhammad emerged as the prophet of the religion of Islam. Through wars of conquest, Islam unified the Arabs, Bedouins, and the town-dwellers of the oases, and within a century, spread throughout most of the present-day Arab-speaking world. The Muslim Wars of Conquest spread the world of Mohamad from Spain in the West to the Indus River in the East. Their large and mobile armies threatened the Great Walls of Constantinople many times. The greatest of their conquests was extinguishing nearly four thousand years of historical and cultural traditions of the Fertile Crescent & Persian Civilizations.
+
+The newfound social organization and rapid expansion that followed the rise of Islam offered new possibilities for the Arabs. A blending of Classical, North African, Persian, Egyptian, and Arabic cultures and technologies lead to innovations in agricultural production and new trading opportunities, particularly in luxury goods. Islam flourished for a millennium during the entire breadth of the Middle Ages. Major disruptions to Islamic civilization development began with the Mongolian and Timurid wars of conquest.
+
+During the Enlightenment, European sailing technology left the old 
+“Silk Road” obsolete. Commerce would be dominated by emerging International Ocean Trade, leaving the old warm-sea and land-linked routes of the Silk Road unnecessarily expensive and dangerous. A steady decline in power and influence occurred under the aging Ottoman Empire. Likewise, Islamic Civilization was forgotten during the Age of Colonization and fell behind during the Era of Industrialization. The World Wars also relegated Islamic Civilization as spectators in the larger showdowns of the modern superpowers.
+
+In the Post-Modern world, the Arab-speaking nations have found great wealth and influence due to their booming populations and access to natural resources, namely oil. Traditional Arab values have since been modified in the 20th century through the combined pressures of urbanization, industrialization, and Western influences. Today, the greatest threats to the stability and development of Arabs and the larger Civilizations of Islam are largely internal. Should the nations of the Middle East begin to work cooperatively through their long historical traditions of trade and tolerance, a new coalition of challengers could arise to redefine the world order of power and politics. 
+
+Can you unite the varied tribes, clans, and nations of the Arab-speaking peoples? Can you spread the name of the holy profit, by word or by sword, to all corners of the world? Can you build a civilization that can stand the test of time? 
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 * Aztecs
 * Babylon
 * Byzantines
