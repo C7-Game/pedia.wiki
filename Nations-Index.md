@@ -35,7 +35,7 @@ During the Enlightenment, European sailing technology left the old _Silk Road_ o
 
 In the Post-Modern world, the Arab-speaking nations have found great wealth and influence due to their booming populations and access to natural resources, namely oil. Traditional Arab values have since been modified in the 20th century through the combined pressures of urbanization, industrialization, and Western influences. Today, the greatest threats to the stability and development of Arabs and the larger Civilizations of Islam are largely internal. Should the nations of the Middle East begin to work cooperatively through their long historical traditions of trade and tolerance, a new coalition of challengers could arise to redefine the world order of power and politics. 
 
-Can you unite the varied tribes, clans, and nations of the Arab-speaking peoples? Can you spread the name of the holy profit, by word or by sword, to all corners of the world? Can you build a civilization that can stand the test of time? 
+Can you unite the varied tribes, clans, and nations of the Arab-speaking peoples? Can you spread the name of the holy prophet, by word or by sword, to all corners of the world? Can you build a civilization that can stand the test of time? 
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
