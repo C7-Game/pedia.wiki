@@ -6,7 +6,6 @@ Reference page with links to the entries for individual nations. If you write an
 * [Babylon](https://github.com/C7-Game/pedia/wiki/Babylon)
 * [Byzantines](https://github.com/C7-Game/pedia/wiki/Byzantines)
 * Carthage
-Carthage
 
 _Traits:_ Industrious & Seafaring
 
