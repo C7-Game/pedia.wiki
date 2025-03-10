@@ -2,6 +2,8 @@ _Traits:_ Industrious & Seafaring
 
 _Starting Technologies:_ Alphabet & Masonry
 
+_Unique Unit:_ Numidian Mercenary
+
 Carthage’s origins trace back to the late eighth century BC, when Phoenician colonists, fleeing Assyrian expansion along the Levantine coast, sought new coasts to settle. According to legend, Queen Dido of Tyre founded the city, naming it Qart-Hadasht, or "New City," signifying its future importance. Strategically positioned on the North African coast near Sicily, Carthage became a vital hub of trans-Mediterranean trade.
 
 Carthaginian merchants sailed from Britain and Spain in the West to Egypt and Tyre in the East, establishing colonies along the classical seas. They traded silver, purple dyes, grain, and wine, amassing riches in the process. Expansion into Spain brought fertile land and rich silver mines, securing Carthage’s dominance in the western Mediterranean. Its prosperity earned it the title "Jewel of the Mediterranean," but success invited competition.
