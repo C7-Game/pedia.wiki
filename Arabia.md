@@ -2,6 +2,8 @@ _Traits:_ Religious & Expansionist
 
 _Starting Technologies:_ Pottery & Ceremonial Burial
 
+_Unique Unit:_ Ansar Warrior
+
 The earliest nomadic inhabitants of the Arabian Peninsula were pastoralists herding sheep, goats, and camels. Some Arabs did settle in cities along the coast and near desert oases where date and cereal agriculture occurred. The major source of wealth was in trade as Arab caravans transported spices, ivory, locally sourced incents, and gold across the Arabian desert. Merchants arrived from India and China to the peninsula and the Horn of Africa, their goods were carried across the deserts, and exchanged in the markets of Europe and the Eurasian Steppe. Arabs existed as mostly raiders and merchants throughout the long history of Antiquity.
 
 During the 7th century AD, Muhammad emerged as the prophet of the religion of Islam. Through wars of conquest, Islam unified the Arabs, Bedouins, and the town-dwellers of the oases, and within a century, spread throughout most of the present-day Arab-speaking world. The Muslim Wars of Conquest spread the world of Mohamad from Spain in the West to the Indus River in the East. Their large and mobile armies threatened the Great Walls of Constantinople many times. The greatest of their conquests was extinguishing nearly four thousand years of historical and cultural traditions of the Fertile Crescent & Persian Civilizations.
