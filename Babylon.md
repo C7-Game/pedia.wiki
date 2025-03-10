@@ -2,6 +2,8 @@ _Traits:_ Scientific & Religious
 
 _Starting Technologies:_ Bronze Working & Ceremonial Burial
 
+_Unique Unit_: Bowman
+
 For over two thousand years, Babylon was the center of the civilized world. Babylon was made rich through the organized management of the Tigris and Euphrates rivers’ irrigation systems; producing food surpluses for export and taxing the lucrative trade routes that connected Egypt and the Mediterranean to the Persian Gulf. 
 
 Many different ethnic groups came to call themselves Babylonian. The Amorites are given credit for establishing the city as the capital of Mesopotamia in the late nineteenth century BC. Predating the Amorite invasion, some scholars speculate Sargon of Akkad founded Babylon as his capital six centuries earlier. The lost city of Agade could be buried deep beneath the ancient ruins, but there is no concrete evidence to suggest this beyond ancient fables.
