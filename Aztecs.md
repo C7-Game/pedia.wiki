@@ -2,6 +2,8 @@ _Traits:_ Agricultural & Militaristic
 
 _Starting Technologies:_ Warrior Code & Ceremonial Burial
 
+_Unique Unit:_ Jaguar Warrior
+
 The Aztec people originated somewhere north of Mesoamerica, likely from the shrublands and deserts to the North Mexican Plateau. Arriving in the Valley of Mexico in the 12th century due to a combination of climatic and population pressures; the Aztecs settled on marshy islands in the middle of Lake Texcoco as the surrounding lakeside was already dominated by respected city-states. Thus the Aztecs founded Tenochtitlán in AD 1325, their capital. The Aztecs sustained themselves and produced abundant food surpluses by developing advanced systems of floating garden agri/aquaculture. The chanampas, or floating gardens, meant the city of Tenochtitlán was both a commercial and agricultural hub of activity, making the Aztecs rich. Historians commonly compared the city of Tenochtitlán to the Venice of the New World. Through careful timing and shrewd diplomacy, the Aztecs formed a triple alliance and dominated the Valley of Mexico.
 
 The Aztecs formed an empire unlike that of the Old World. Much of their territory was organized by local rulers who paid the Aztecs tribute of goods and slaves. They formed an empire of terror and booty rather than a domain of uniformity and conformity. The Aztecs did not invent blood sacrifice, long practiced by the Maya and Toltecs before. However, they did embrace the practice enthusiastically and on a scale that was unique to Meso-American Civilization. By 1500, the Aztecs dominated central Mexico, extracting tribute from hundreds of minor tribes and cities. They earned the ire of their neighbors and the resentment of many. 
