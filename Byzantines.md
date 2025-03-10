@@ -2,6 +2,8 @@ _Traits:_ Scientific & Seafaring
 
 _Starting Technologies:_ Bronze Working & Alphabet
 
+_Unique Unit:_ Dromon
+
 Constantine the Great envisioned Byzantium as the heart of his empire—One Emperor, One God, One Empire. Known for its stubborn resistance during the Roman Civil Wars, Byzantium’s natural defenses made it an ideal capital when Constantine relocated it eastward in the fourth century AD. This move allowed the Romans to monitor the frontiers of Dacia and Persia while better administering the wealthy eastern provinces. Once a minor Greek polis, Byzantium was transformed into the New Rome, later known as Constantinople. For a thousand years, it withstood invasions by the Huns, Avars, Bulgars, Arabs, and Persians until the Turks, led by Mehmet the Conqueror, seized it in 1453. With gunpowder, they ended the last remnant of classical civilization.
 
 The Byzantine Empire reached its territorial and imperial apex under Emperor Justinian and Empress Theodora. Often considered the last true Roman Emperor and the first true Byzantine Empress, they entrusted the great general Belisarius with both defense and conquest. Belisarius achieved remarkable victories in North Africa and Italy, securing the first Roman triumph in over a century and reviving the phrase Mare Nostrum—“Our Sea”—as a symbol of restoration. This marked a new era for the Eastern Romans following the fall of the Western Roman Empire to Germanic invasions in 476 AD.
