@@ -1,6 +1,8 @@
 _Traits:_  Expansionist & Industrious
 
-_Starting Technologies:_  Pottery & Masonry 
+_Starting Technologies:_  Pottery & Masonry
+
+_Unique Unit:_ F-15
 
 The United States of America originated from a handful of British Colonies in the 15th Century AD. It was the pioneering European colonial group to declare independence from the “Old World,” establishing its foundation on Classical Republicanism and English Common Law. 
 Early American History is defined by aggressive territorial expansion, self-cultural development, and industrialization. The late 18th century to the American Civil War was the time of manifest destiny. By 1860, the young republic stretched from New York in the East to San Francisco in the West, from Chicago in the North to New Orleans in the South. 
