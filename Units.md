@@ -1,0 +1,104 @@
+| Unit name  | Animation | Notes/Status |
+| ------------- | ------------- | ------------- |
+||**Foot Units**
+|Settler| Carthaginian settler by Plotinus | Integrated
+|Worker| Carthaginian worker by Plotinus https://forums.civfanatics.com/resources/carthaginian-worker.15766/ |
+|Scout| European scout by utahjazz7 https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/ | Matches his swordsman
+|Explorer
+|Marine
+|Modern Paratrooper
+|Warrior| Mediterranean stone age tribal warrior by Sandris https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/ | any of these would do but Med looks most neutral
+|Archer
+|Spearman
+|Swordsman| European swordsman by utahjazz7 https://forums.civfanatics.com/threads/the-unit-library.22289/page-30#post-813863 | Matches his scout
+|Pikeman| "Elf" spearman by utahjazz7 https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/ |
+|Longbowman| longbowman by utahjazz7 https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/ |
+|Musketman
+|Rifleman
+|Infantry
+|Medieval Infantry
+|Guerilla| Separatist European guerilla by utahjazz7 https://forums.civfanatics.com/threads/the-unit-library.22289/page-30#post-813863
+|Crusader
+|Paratrooper
+|TOW Infantry
+||**Mounted Units**
+|Chariot
+|Horseman
+|Knight
+|Cavalry
+|Ancient Cavalry
+||**Mechanical Units**
+|Tank
+|Mech Infantry
+|Modern Armor
+|Catapult
+|Cannon
+|Artillery
+|Radar Artillery
+|Cruise Missile
+|Tactical Nuke
+|ICBM
+|Trebuchet
+|Flak
+|Mobile SAM
+||**Sea Units**
+|Galley| Phoenician bireme by aaglo https://forums.civfanatics.com/threads/new-unit-phoenician-bireme.88349/ |
+|Caravel
+|Frigate
+|Galleon
+|Ironclad
+|Transport
+|Carrier
+|Submarine
+|Destroyer
+|Battleship
+|AEGIS Cruiser
+|Nuclear Submarine
+|Privateer
+|Cruiser
+|Curragh
+||**Air Units**
+|Fighter
+|Bomber
+|Helicopter
+|Jet Fighter
+|Stealth Fighter
+|Stealth Bomber
+||**Special Units**
+|Military Leader
+|Scientific Leader
+|Army
+|Princess
+|King| Mr T by Plotinus https://forums.civfanatics.com/resources/mr-t.7552/ | We have to have some fun with this...
+||**Civ Unique Units**
+|Aztec Jaguar Warrior| Jaguar warrior by utahjazz7 https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/
+|Babylonian Bowman| Late Babylonian archer by register https://forums.civfanatics.com/resources/babylonian-unit-pack.23834/
+|Greek Hoplite
+|Zulu Impi
+|Roman Legionary| Roman Legion by Kinboat https://forums.civfanatics.com/threads/new-unit-roman-legion-3-2-04.80558/
+|Persian Immortals| Later Persian swordsman by Sandris | A spearman would be more accurate, but we need it to match the stats/lines and at least it's better than Arabian Nights
+|Egyptian War Chariot| Hyksos chariot by register https://forums.civfanatics.com/resources/bronze-age-chariots-ii.24216/
+|Chinese Rider| Han horse spearman by Sandris https://forums.civfanatics.com/resources/chinese-ancient-units.10620/
+|Iroquois Mounted Warrior
+|French Musketeer
+|Japanese Samurai
+|Indian War Elephant
+|Russian Cossack
+|German Panzer
+|English Man-O-War
+|American F-15
+|Viking Berserker| Dark Ages Saxon axeman by Sandris https://forums.civfanatics.com/resources/german-units-part-3.11506/
+|Spanish Conquistador
+|Mongolian Keshik
+|Arabian Ansar Warrior| Umayyad horseman by Sandris https://forums.civfanatics.com/resources/desert-wind-arabian-units-part-i.10732/
+|Celtic Gallic Swordsman| Gauls bronze age swordsman by Sandris https://forums.civfanatics.com/resources/gauls.11336/ Celtic warrior by utahjazz7 https://forums.civfanatics.com/threads/new-unit-celtic-warrior-june-1-2005.120169/
+|Ottoman Sipahi
+|Carthaginian Libyan Mercenary
+|Korean Hwacha
+|Sumerian Enkidu Warrior
+|Hittite Three Man Chariot| Hittite chariot II by register https://forums.civfanatics.com/resources/bronze-age-chariots-ii.24216/
+|Portuguese Carrack
+|Dutch Swiss Mercenary| Scutatio by utahjazz7 https://forums.civfanatics.com/threads/new-unit-scutatio.69002/
+|Byzantine Dromon
+|Mayan Javelin Thrower
+|Incan Chasquis Scout| Mesoamerican stone age tribal warrior by Sandris https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/ |
