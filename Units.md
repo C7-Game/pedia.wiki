@@ -10,15 +10,15 @@
 |Warrior| [Mediterranean stone age tribal warrior by Sandris]( https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/) | any of these would do but Med looks most neutral
 |Archer
 |Spearman
-|Swordsman| [European swordsman by utahjazz7](https://forums.civfanatics.com/threads/the-unit-library.22289/page-30#post-813863) | Matches his scout
+|Swordsman| [European swordsman by utahjazz7](https://forums.civfanatics.com/threads/new-unit-european-swordsman.43266/) | Matches his scout
 |Pikeman| ["Elf" spearman by utahjazz7]( https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/) - [European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
 |Longbowman| [longbowman by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/) |
 |Musketman
 |Rifleman| something from Napoleonica set by Sandris
 |Infantry
-|Medieval Infantry| [Dark Ages Goths swordsman by Sandris](https://forums.civfanatics.com/resources/classical-maya-unit-pack.25811/) | looks like it could be an upgrade to utah's swordsman 
+|Medieval Infantry| [Dark Ages Goths swordsman by Sandris](https://forums.civfanatics.com/resources/german-units-part-3.11506/) | looks like an upgrade to utah's swordsman 
 |Guerilla| [Separatist European guerilla by utahjazz7]( https://forums.civfanatics.com/threads/the-unit-library.22289/page-30#post-813863)
-|Crusader
+|Crusader| [Hospitaller Swordsman by utahjazz7](https://forums.civfanatics.com/resources/hospitaller-swordsman.9997/)
 |Paratrooper
 |TOW Infantry
 ||**Mounted Units**
@@ -26,7 +26,7 @@
 |Horseman
 |Knight
 |Cavalry| something from Napoleonica set by Sandris
-|Ancient Cavalry
+|Ancient Cavalry| [Oscan Companion by utahjazz7](https://forums.civfanatics.com/threads/oscan-companion-horseman-december-26-2004.108353/)
 ||**Mechanical Units**
 |Tank
 |Mech Infantry
@@ -78,7 +78,8 @@
 |Roman Legionary| [Roman Legion by Kinboat]( https://forums.civfanatics.com/threads/new-unit-roman-legion-3-2-04.80558/)
 |Persian Immortals| [Later Persian swordsman by Sandris](https://forums.civfanatics.com/resources/persian-units.12517/) | A spearman would be more accurate, but we need it to match the stats/lines and at least it's better than Arabian Nights
 |Egyptian War Chariot| [Hyksos chariot by register]( https://forums.civfanatics.com/resources/bronze-age-chariots-ii.24216/)
-|Chinese Rider| [Han horse spearman by Sandris]( https://forums.civfanatics.com/resources/chinese-ancient-units.10620/)
+|Chinese Rider| [Han horse spearman by Sandris]( https://forums.civfanatics.com/resources/chinese-ancient-units.10620/) |
+Any from this set might work but this one looks the most like the Rider. A horse archer would be interesting but the unit requires iron.
 |Iroquois Mounted Warrior
 |French Musketeer
 |Japanese Samurai
