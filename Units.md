@@ -2,22 +2,22 @@
 | ------------- | ------------- | ------------- |
 ||**Foot Units**
 |Settler| Carthaginian settler by Plotinus | Integrated
-|Worker| Carthaginian worker by Plotinus https://forums.civfanatics.com/resources/carthaginian-worker.15766/ |
-|Scout| European scout by utahjazz7 https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/ | Matches his swordsman
+|Worker| [Carthaginian worker by Plotinus]( https://forums.civfanatics.com/resources/carthaginian-worker.15766/) |
+|Scout| [European scout by utahjazz7]( https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/) | Matches his swordsman
 |Explorer
 |Marine
 |Modern Paratrooper
-|Warrior| Mediterranean stone age tribal warrior by Sandris https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/ | any of these would do but Med looks most neutral
+|Warrior| [Mediterranean stone age tribal warrior by Sandris]( https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/) | any of these would do but Med looks most neutral
 |Archer
 |Spearman
-|Swordsman| European swordsman by utahjazz7 https://forums.civfanatics.com/threads/the-unit-library.22289/page-30#post-813863 | Matches his scout
-|Pikeman| "Elf" spearman by utahjazz7 https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/ |
-|Longbowman| longbowman by utahjazz7 https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/ |
+|Swordsman| [European swordsman by utahjazz7](https://forums.civfanatics.com/threads/the-unit-library.22289/page-30#post-813863) | Matches his scout
+|Pikeman| ["Elf" spearman by utahjazz7]( https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/) - [European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
+|Longbowman| [longbowman by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/) |
 |Musketman
-|Rifleman
+|Rifleman| something from Napoleonica set by Sandris
 |Infantry
-|Medieval Infantry
-|Guerilla| Separatist European guerilla by utahjazz7 https://forums.civfanatics.com/threads/the-unit-library.22289/page-30#post-813863
+|Medieval Infantry| [Dark Ages Goths swordsman by Sandris](https://forums.civfanatics.com/resources/classical-maya-unit-pack.25811/) | looks like it could be an upgrade to utah's swordsman 
+|Guerilla| [Separatist European guerilla by utahjazz7]( https://forums.civfanatics.com/threads/the-unit-library.22289/page-30#post-813863)
 |Crusader
 |Paratrooper
 |TOW Infantry
@@ -25,7 +25,7 @@
 |Chariot
 |Horseman
 |Knight
-|Cavalry
+|Cavalry| something from Napoleonica set by Sandris
 |Ancient Cavalry
 ||**Mechanical Units**
 |Tank
@@ -42,7 +42,7 @@
 |Flak
 |Mobile SAM
 ||**Sea Units**
-|Galley| Phoenician bireme by aaglo https://forums.civfanatics.com/threads/new-unit-phoenician-bireme.88349/ |
+|Galley| [Phoenician bireme by aaglo]( https://forums.civfanatics.com/threads/new-unit-phoenician-bireme.88349/) |
 |Caravel
 |Frigate
 |Galleon
@@ -69,16 +69,16 @@
 |Scientific Leader
 |Army
 |Princess
-|King| Mr T by Plotinus https://forums.civfanatics.com/resources/mr-t.7552/ | We have to have some fun with this...
+|King| [Mr T by Plotinus]( https://forums.civfanatics.com/resources/mr-t.7552/) | We have to have _some_ fun with this...
 ||**Civ Unique Units**
-|Aztec Jaguar Warrior| Jaguar warrior by utahjazz7 https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/
-|Babylonian Bowman| Late Babylonian archer by register https://forums.civfanatics.com/resources/babylonian-unit-pack.23834/
-|Greek Hoplite
+|Aztec Jaguar Warrior| [Jaguar warrior by utahjazz7]( https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/)
+|Babylonian Bowman| [Late Babylonian archer by register]( https://forums.civfanatics.com/resources/babylonian-unit-pack.23834/)
+|Greek Hoplite| [Early iron age spearman by Sandris](https://forums.civfanatics.com/resources/byzantinian-units-part-i.11659/)
 |Zulu Impi
-|Roman Legionary| Roman Legion by Kinboat https://forums.civfanatics.com/threads/new-unit-roman-legion-3-2-04.80558/
-|Persian Immortals| Later Persian swordsman by Sandris | A spearman would be more accurate, but we need it to match the stats/lines and at least it's better than Arabian Nights
-|Egyptian War Chariot| Hyksos chariot by register https://forums.civfanatics.com/resources/bronze-age-chariots-ii.24216/
-|Chinese Rider| Han horse spearman by Sandris https://forums.civfanatics.com/resources/chinese-ancient-units.10620/
+|Roman Legionary| [Roman Legion by Kinboat]( https://forums.civfanatics.com/threads/new-unit-roman-legion-3-2-04.80558/)
+|Persian Immortals| [Later Persian swordsman by Sandris](https://forums.civfanatics.com/resources/persian-units.12517/) | A spearman would be more accurate, but we need it to match the stats/lines and at least it's better than Arabian Nights
+|Egyptian War Chariot| [Hyksos chariot by register]( https://forums.civfanatics.com/resources/bronze-age-chariots-ii.24216/)
+|Chinese Rider| [Han horse spearman by Sandris]( https://forums.civfanatics.com/resources/chinese-ancient-units.10620/)
 |Iroquois Mounted Warrior
 |French Musketeer
 |Japanese Samurai
@@ -87,18 +87,18 @@
 |German Panzer
 |English Man-O-War
 |American F-15
-|Viking Berserker| Dark Ages Saxon axeman by Sandris https://forums.civfanatics.com/resources/german-units-part-3.11506/
+|Viking Berserker| [Dark Ages Saxon axeman by Sandris]( https://forums.civfanatics.com/resources/german-units-part-3.11506/)
 |Spanish Conquistador
 |Mongolian Keshik
-|Arabian Ansar Warrior| Umayyad horseman by Sandris https://forums.civfanatics.com/resources/desert-wind-arabian-units-part-i.10732/
-|Celtic Gallic Swordsman| Gauls bronze age swordsman by Sandris https://forums.civfanatics.com/resources/gauls.11336/ Celtic warrior by utahjazz7 https://forums.civfanatics.com/threads/new-unit-celtic-warrior-june-1-2005.120169/
+|Arabian Ansar Warrior| [Umayyad horseman by Sandris]( https://forums.civfanatics.com/resources/desert-wind-arabian-units-part-i.10732/)
+|Celtic Gallic Swordsman| [Gauls bronze age swordsman by Sandris]( https://forums.civfanatics.com/resources/gauls.11336/) - [Celtic warrior by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-celtic-warrior-june-1-2005.120169/)
 |Ottoman Sipahi
-|Carthaginian Libyan Mercenary
+|Carthaginian Numidian Mercenary| [Carthaginian pikeman by Sandris](https://forums.civfanatics.com/resources/re-scaled-maghrebian-infantry.11495/)
 |Korean Hwacha
 |Sumerian Enkidu Warrior
-|Hittite Three Man Chariot| Hittite chariot II by register https://forums.civfanatics.com/resources/bronze-age-chariots-ii.24216/
+|Hittite Three Man Chariot| [Hittite chariot II by register]( https://forums.civfanatics.com/resources/bronze-age-chariots-ii.24216/)
 |Portuguese Carrack
-|Dutch Swiss Mercenary| Scutatio by utahjazz7 https://forums.civfanatics.com/threads/new-unit-scutatio.69002/
+|Dutch Swiss Mercenary| [Scutatio by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-scutatio.69002/)
 |Byzantine Dromon
-|Mayan Javelin Thrower
-|Incan Chasquis Scout| Mesoamerican stone age tribal warrior by Sandris https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/ |
+|Mayan Javelin Thrower| [Classical Maya jaguar javelin thrower by ShiroKobbure](https://forums.civfanatics.com/resources/classical-maya-unit-pack.25811/) | the first one on the bottom row, it's a literal jaguar thrower! if you know you know 
+|Incan Chasquis Scout| [Mesoamerican stone age tribal warrior by Sandris]( https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/) |
