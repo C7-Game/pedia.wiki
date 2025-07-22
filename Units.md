@@ -3,14 +3,14 @@
 ||**Foot Units**
 |Settler| Carthaginian settler by Plotinus | Integrated
 |Worker| [Carthaginian worker by Plotinus]( https://forums.civfanatics.com/resources/carthaginian-worker.15766/) |
-|Scout| [European scout by utahjazz7]( https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/) | Matches his swordsman
+|Scout| [European scout by utahjazz7]( https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/) | Matches his swordsman, spearman
 |Explorer
-|Marine
-|Modern Paratrooper
+|Marine| [French Marine by ShiroKobbure](https://forums.civfanatics.com/resources/french-marine.25325/) | more unique look vs other modern infantry
+|Modern Paratrooper| [Modern infantry by Balou](https://forums.civfanatics.com/resources/modern-infantry.717/) | Download airdrop animation separately 
 |Warrior| [Mediterranean stone age tribal warrior by Sandris]( https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/) | any of these would do but Med looks most neutral
 |Archer
-|Spearman
-|Swordsman| [European swordsman by utahjazz7](https://forums.civfanatics.com/threads/new-unit-european-swordsman.43266/) | Matches his scout
+|Spearman| [European spearman by utahjazz7](https://forums.civfanatics.com/resources/european-spearman.1531/) | Matches his swordsman, scout
+|Swordsman| [European swordsman by utahjazz7](https://forums.civfanatics.com/threads/new-unit-european-swordsman.43266/) | Matches his spearman, scout
 |Pikeman| ["Elf" spearman by utahjazz7]( https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/) - [European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
 |Longbowman| [longbowman by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/) |
 |Musketman
@@ -44,7 +44,7 @@
 ||**Sea Units**
 |Galley| [Phoenician bireme by aaglo]( https://forums.civfanatics.com/threads/new-unit-phoenician-bireme.88349/) |
 |Caravel
-|Frigate
+|Frigate| [Heavy Frigate by aaglo](https://forums.civfanatics.com/resources/heavy-frigate.23722/)
 |Galleon
 |Ironclad
 |Transport
