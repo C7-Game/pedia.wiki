@@ -8,7 +8,7 @@
 |Marine| [French Marine by ShiroKobbure](https://forums.civfanatics.com/resources/french-marine.25325/) | more unique look vs other modern infantry
 |Modern Paratrooper| [Modern infantry by Balou](https://forums.civfanatics.com/resources/modern-infantry.717/) | Download airdrop animation separately 
 |Warrior| [Mediterranean stone age tribal warrior by Sandris]( https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/) | any of these would do but Med looks most neutral
-|Archer
+|Archer| [Aztec peasant archer by Ares de Borg](https://forums.civfanatics.com/resources/aztec-peasant-archer.8828/)
 |Spearman| [European spearman by utahjazz7](https://forums.civfanatics.com/resources/european-spearman.1531/) | Matches his swordsman, scout
 |Swordsman| [European swordsman by utahjazz7](https://forums.civfanatics.com/threads/new-unit-european-swordsman.43266/) | Matches his spearman, scout
 |Pikeman| ["Elf" spearman by utahjazz7]( https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/) - [European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
@@ -43,9 +43,9 @@
 |Mobile SAM
 ||**Sea Units**
 |Galley| [Phoenician bireme by aaglo]( https://forums.civfanatics.com/threads/new-unit-phoenician-bireme.88349/) |
-|Caravel
+|Caravel| [Cog by aaglo](https://forums.civfanatics.com/threads/unit-update-cog-kogge.80574/)
 |Frigate| [Heavy Frigate by aaglo](https://forums.civfanatics.com/resources/heavy-frigate.23722/)
-|Galleon
+|Galleon| [East Indiaman by Orthanc](https://forums.civfanatics.com/threads/new-unit-east-indiaman.115650/#post-2664634)
 |Ironclad
 |Transport
 |Carrier
@@ -54,9 +54,9 @@
 |Battleship
 |AEGIS Cruiser
 |Nuclear Submarine
-|Privateer
+|Privateer| [Pirate frigate by aaglo](https://forums.civfanatics.com/threads/new-unit-pirate-frigate-jan-29th-2005.110905/)
 |Cruiser
-|Curragh
+|Curragh| [Minoan galley by aaglo](https://forums.civfanatics.com/threads/minoan-galley-sep-16th-2005.128865/) - [Polynesian voyaging canoe by embryodead](https://forums.civfanatics.com/threads/new-unit-polynesian-voyaging-canoe.40907/) | Both are oddly specific, but there are very few primitive boat units that are not conversions
 ||**Air Units**
 |Fighter
 |Bomber
@@ -78,15 +78,14 @@
 |Roman Legionary| [Roman Legion by Kinboat]( https://forums.civfanatics.com/threads/new-unit-roman-legion-3-2-04.80558/)
 |Persian Immortals| [Later Persian swordsman by Sandris](https://forums.civfanatics.com/resources/persian-units.12517/) | A spearman would be more accurate, but we need it to match the stats/lines and at least it's better than Arabian Nights
 |Egyptian War Chariot| [Hyksos chariot by register]( https://forums.civfanatics.com/resources/bronze-age-chariots-ii.24216/)
-|Chinese Rider| [Han horse spearman by Sandris]( https://forums.civfanatics.com/resources/chinese-ancient-units.10620/) |
-Any from this set might work but this one looks the most like the Rider. A horse archer would be interesting but the unit requires iron.
+|Chinese Rider| [Han horse spearman by Sandris]( https://forums.civfanatics.com/resources/chinese-ancient-units.10620/) | Any from this set might work but this one looks the most like the Rider. A horse archer would be interesting but the unit requires iron.
 |Iroquois Mounted Warrior
 |French Musketeer
 |Japanese Samurai
-|Indian War Elephant
+|Indian War Elephant| [Early Rajput elephant by Balam-Agab](https://forums.civfanatics.com/threads/empires-of-the-east-rajputs.538271/)
 |Russian Cossack
 |German Panzer
-|English Man-O-War
+|English Man-O-War| [War galleon by aaglo](https://forums.civfanatics.com/threads/new-units-golden-hind-english-war-galleon.79997/)
 |American F-15
 |Viking Berserker| [Dark Ages Saxon axeman by Sandris]( https://forums.civfanatics.com/resources/german-units-part-3.11506/)
 |Spanish Conquistador
@@ -98,7 +97,7 @@ Any from this set might work but this one looks the most like the Rider. A horse
 |Korean Hwacha
 |Sumerian Enkidu Warrior
 |Hittite Three Man Chariot| [Hittite chariot II by register]( https://forums.civfanatics.com/resources/bronze-age-chariots-ii.24216/)
-|Portuguese Carrack
+|Portuguese Carrack| [Carrack by Orthanc](https://forums.civfanatics.com/resources/carrack.5993/)
 |Dutch Swiss Mercenary| [Scutatio by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-scutatio.69002/)
 |Byzantine Dromon
 |Mayan Javelin Thrower| [Classical Maya jaguar javelin thrower by ShiroKobbure](https://forums.civfanatics.com/resources/classical-maya-unit-pack.25811/) | the first one on the bottom row, it's a literal jaguar thrower! if you know you know 
