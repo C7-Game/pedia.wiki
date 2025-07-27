@@ -1,8 +1,10 @@
 | Unit name  | Animation | Notes/Status |
 | ------------- | ------------- | ------------- |
 ||**Foot Units**
-|Settler| Carthaginian settler by Plotinus | Integrated
+|~~Settler~~| Carthaginian settler by Plotinus | Integrated
 |Worker| [Carthaginian worker by Plotinus]( https://forums.civfanatics.com/resources/carthaginian-worker.15766/) |
+| | [Industrial worker by ShiroKobbure](https://forums.civfanatics.com/resources/industrial-worker.25305/) | industrial era specific
+| | [Modern worker by ShiroKobbure](https://forums.civfanatics.com/resources/modern-worker.21043/) | modern era specific
 |Scout| [European scout by utahjazz7]( https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/) | Matches his swordsman, spearman
 |Explorer
 |Marine| [French Marine by ShiroKobbure](https://forums.civfanatics.com/resources/french-marine.25325/) | more unique look vs other modern infantry
@@ -10,21 +12,24 @@
 |Warrior| [Mediterranean stone age tribal warrior by Sandris]( https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/) | any of these would do but Med looks most neutral
 |Archer| [Aztec peasant archer by Ares de Borg](https://forums.civfanatics.com/resources/aztec-peasant-archer.8828/)
 |Spearman| [European spearman by utahjazz7](https://forums.civfanatics.com/resources/european-spearman.1531/) | Matches his swordsman, scout
-|Swordsman| [European swordsman by utahjazz7](https://forums.civfanatics.com/threads/new-unit-european-swordsman.43266/) | Matches his spearman, scout
-|Pikeman| ["Elf" spearman by utahjazz7]( https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/) - [European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
+|Swordsman| [European swordsman by utahjazz7](https://forums.civfanatics.com/threads/new-unit-european-swordsman.43266/) | Matches his spearman, scout, but is it too medieval?
+|Pikeman| ["Elf" spearman by utahjazz7]( https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/)
+| | [European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
 |Longbowman| [longbowman by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/) |
 |Musketman
 |Rifleman| something from Napoleonica set by Sandris
 |Infantry
 |Medieval Infantry| [Dark Ages Goths swordsman by Sandris](https://forums.civfanatics.com/resources/german-units-part-3.11506/) | looks like an upgrade to utah's swordsman 
+| | [Serbian swordsman by Micaelus](https://forums.civfanatics.com/resources/serbian-regular-swordsman.8826/)
 |Guerilla| [Separatist European guerilla by utahjazz7]( https://forums.civfanatics.com/threads/the-unit-library.22289/page-30#post-813863)
-|Crusader| [Hospitaller Swordsman by utahjazz7](https://forums.civfanatics.com/resources/hospitaller-swordsman.9997/)
+|Crusader| [Black Hospitaller Swordsman by Vuldacon & utahjazz7](https://forums.civfanatics.com/resources/black-hospitaller-swordsman.22144/)
 |Paratrooper
 |TOW Infantry
 ||**Mounted Units**
 |Chariot
-|Horseman
-|Knight
+|Horseman | [European horse spearman by Micaelus](https://forums.civfanatics.com/resources/european-horse-spearman.9822/) | A bit late style, and explicitly matches embryodead's spearman that I have down for (medieval) pikeman
+| | [LOTR Rohirrim by utahjazz7](https://forums.civfanatics.com/resources/lotr-rohirrim.1489/) | Also a bit late but I love it
+|Knight| <img width="122" height="125" alt="image" src="https://github.com/user-attachments/assets/66c778a8-d78a-4c07-a647-02b00f08b689" /> | WHERE IS THIS UNIT FROM??
 |Cavalry| something from Napoleonica set by Sandris
 |Ancient Cavalry| [Oscan Companion by utahjazz7](https://forums.civfanatics.com/threads/oscan-companion-horseman-december-26-2004.108353/)
 ||**Mechanical Units**
@@ -54,9 +59,10 @@
 |Battleship
 |AEGIS Cruiser
 |Nuclear Submarine
-|Privateer| [Pirate frigate by aaglo](https://forums.civfanatics.com/threads/new-unit-pirate-frigate-jan-29th-2005.110905/)
+|Privateer| [Pirate frigate by aaglo](https://forums.civfanatics.com/threads/new-unit-pirate-frigate-jan-29th-2005.110905/) | maybe too large and late for the role
 |Cruiser
-|Curragh| [Minoan galley by aaglo](https://forums.civfanatics.com/threads/minoan-galley-sep-16th-2005.128865/) - [Polynesian voyaging canoe by embryodead](https://forums.civfanatics.com/threads/new-unit-polynesian-voyaging-canoe.40907/) | Both are oddly specific, but there are very few primitive boat units that are not conversions
+|Curragh| [Minoan galley by aaglo](https://forums.civfanatics.com/threads/minoan-galley-sep-16th-2005.128865/)
+| | [Polynesian voyaging canoe by embryodead](https://forums.civfanatics.com/threads/new-unit-polynesian-voyaging-canoe.40907/) | Both are oddly specific, but there are very few primitive boat units that are not conversions
 ||**Air Units**
 |Fighter
 |Bomber
@@ -91,7 +97,8 @@
 |Spanish Conquistador
 |Mongolian Keshik
 |Arabian Ansar Warrior| [Umayyad horseman by Sandris]( https://forums.civfanatics.com/resources/desert-wind-arabian-units-part-i.10732/)
-|Celtic Gallic Swordsman| [Gauls bronze age swordsman by Sandris]( https://forums.civfanatics.com/resources/gauls.11336/) - [Celtic warrior by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-celtic-warrior-june-1-2005.120169/)
+|Celtic Gallic Swordsman| [Gauls bronze age swordsman by Sandris]( https://forums.civfanatics.com/resources/gauls.11336/)
+| | [Celtic warrior by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-celtic-warrior-june-1-2005.120169/)
 |Ottoman Sipahi
 |Carthaginian Numidian Mercenary| [Carthaginian pikeman by Sandris](https://forums.civfanatics.com/resources/re-scaled-maghrebian-infantry.11495/)
 |Korean Hwacha
