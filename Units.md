@@ -17,7 +17,7 @@
 | | [European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
 |Longbowman| [longbowman by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/) |
 |Musketman
-|Rifleman| something from Napoleonica set by Sandris
+|Rifleman| something from [Napoleonica set by Sandris](https://forums.civfanatics.com/threads/napoleonica-powder-smoke-over-europe.320579/)
 |Infantry
 |Medieval Infantry| [Dark Ages Goths swordsman by Sandris](https://forums.civfanatics.com/resources/german-units-part-3.11506/) | looks like an upgrade to utah's swordsman 
 | | [Serbian swordsman by Micaelus](https://forums.civfanatics.com/resources/serbian-regular-swordsman.8826/)
@@ -30,7 +30,7 @@
 |Horseman | [European horse spearman by Micaelus](https://forums.civfanatics.com/resources/european-horse-spearman.9822/) | A bit late style, and explicitly matches embryodead's spearman that I have down for (medieval) pikeman
 | | [LOTR Rohirrim by utahjazz7](https://forums.civfanatics.com/resources/lotr-rohirrim.1489/) | Also a bit late but I love it
 |Knight| <img width="122" height="125" alt="image" src="https://github.com/user-attachments/assets/66c778a8-d78a-4c07-a647-02b00f08b689" /> | WHERE IS THIS UNIT FROM??
-|Cavalry| something from Napoleonica set by Sandris
+|Cavalry| something from [Napoleonica set by Sandris](https://forums.civfanatics.com/threads/napoleonica-powder-smoke-over-europe.320579/)
 |Ancient Cavalry| [Oscan Companion by utahjazz7](https://forums.civfanatics.com/threads/oscan-companion-horseman-december-26-2004.108353/)
 ||**Mechanical Units**
 |Tank
