@@ -72,9 +72,10 @@
 |Stealth Fighter
 |Stealth Bomber
 ||**Special Units**
-|Military Leader
-|Scientific Leader
-|Army
+|Military Leader | [Duelist alt version by ruby_sauce](https://forums.civfanatics.com/threads/new-unit-duelist-nov-28-2013.515573/#post-12924833)
+|Scientific Leader | [Preacher by ShiroKobbure](https://forums.civfanatics.com/resources/preacher.23312/) | could pass as a professor...
+|Army | [Roman army by Kinboat](https://forums.civfanatics.com/threads/new-unit-roman-army-3-21-04.82525/) 
+| | [Rashidun army by ronning](https://forums.civfanatics.com/resources/rashidun-army.23731/) | He made a lot of these, this one is boring but certainly generic
 |Princess
 |King| [Mr T by Plotinus]( https://forums.civfanatics.com/resources/mr-t.7552/) | We have to have _some_ fun with this...
 ||**Civ Unique Units**
