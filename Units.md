@@ -6,7 +6,7 @@
 | | [Industrial worker by ShiroKobbure](https://forums.civfanatics.com/resources/industrial-worker.25305/) | industrial era specific
 | | [Modern worker by ShiroKobbure](https://forums.civfanatics.com/resources/modern-worker.21043/) | modern era specific
 |Scout| [European scout by utahjazz7]( https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/) | Matches his swordsman, spearman
-|Explorer
+|Explorer| [German explorer by Virote_Considon](https://forums.civfanatics.com/resources/german-explorer.15986/) | Niche, but not a lot of explorer units to be found
 |Marine| [French Marine by ShiroKobbure](https://forums.civfanatics.com/resources/french-marine.25325/) | more unique look vs other modern infantry
 |Modern Paratrooper| [Modern infantry by Balou](https://forums.civfanatics.com/resources/modern-infantry.717/) | Download airdrop animation separately 
 |Warrior| [Mediterranean stone age tribal warrior by Sandris]( https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/) | any of these would do but Med looks most neutral
@@ -18,18 +18,19 @@
 |Longbowman| [longbowman by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/) |
 |Musketman
 |Rifleman| something from [Napoleonica set by Sandris](https://forums.civfanatics.com/threads/napoleonica-powder-smoke-over-europe.320579/)
-|Infantry
+|Infantry| [US infantry later by imperator1961](https://forums.civfanatics.com/resources/world-in-flame-ww1-u-s-a.18711/)
 |Medieval Infantry| [Dark Ages Goths swordsman by Sandris](https://forums.civfanatics.com/resources/german-units-part-3.11506/) | looks like an upgrade to utah's swordsman 
 | | [Serbian swordsman by Micaelus](https://forums.civfanatics.com/resources/serbian-regular-swordsman.8826/)
 |Guerilla| [Separatist European guerilla by utahjazz7]( https://forums.civfanatics.com/threads/the-unit-library.22289/page-30#post-813863)
 |Crusader| [Black Hospitaller Swordsman by Vuldacon & utahjazz7](https://forums.civfanatics.com/resources/black-hospitaller-swordsman.22144/)
-|Paratrooper
+|Paratrooper | [US LRRP by Gary Childress](https://forums.civfanatics.com/resources/us-lrrp-detachment.17159/) | not sure if this one has civ colors
 |TOW Infantry
 ||**Mounted Units**
 |Chariot
 |Horseman | [European horse spearman by Micaelus](https://forums.civfanatics.com/resources/european-horse-spearman.9822/) | A bit late style, and explicitly matches embryodead's spearman that I have down for (medieval) pikeman
 | | [LOTR Rohirrim by utahjazz7](https://forums.civfanatics.com/resources/lotr-rohirrim.1489/) | Also a bit late but I love it
 |Knight| <img width="122" height="125" alt="image" src="https://github.com/user-attachments/assets/66c778a8-d78a-4c07-a647-02b00f08b689" /> | WHERE IS THIS UNIT FROM??
+| | [Serbian horseman by Micaelus](https://forums.civfanatics.com/resources/serbian-horseman.9577/)
 |Cavalry| something from [Napoleonica set by Sandris](https://forums.civfanatics.com/threads/napoleonica-powder-smoke-over-europe.320579/)
 |Ancient Cavalry| [Oscan Companion by utahjazz7](https://forums.civfanatics.com/threads/oscan-companion-horseman-december-26-2004.108353/)
 ||**Mechanical Units**
@@ -37,7 +38,7 @@
 |Mech Infantry
 |Modern Armor
 |Catapult
-|Cannon
+|Cannon | [French artillery 17th C by imperator1961](https://forums.civfanatics.com/resources/european-wars-the-french-mid-16th-c-mid-18th-c.12459/)
 |Artillery
 |Radar Artillery
 |Cruise Missile
@@ -86,7 +87,7 @@
 |Egyptian War Chariot| [Hyksos chariot by register]( https://forums.civfanatics.com/resources/bronze-age-chariots-ii.24216/)
 |Chinese Rider| [Han horse spearman by Sandris]( https://forums.civfanatics.com/resources/chinese-ancient-units.10620/) | Any from this set might work but this one looks the most like the Rider. A horse archer would be interesting but the unit requires iron.
 |Iroquois Mounted Warrior
-|French Musketeer
+|French Musketeer | [Musketeer de la Garde by imperator1961](https://forums.civfanatics.com/resources/european-wars-the-french-mid-16th-c-mid-18th-c.12459/)
 |Japanese Samurai
 |Indian War Elephant| [Early Rajput elephant by Balam-Agab](https://forums.civfanatics.com/threads/empires-of-the-east-rajputs.538271/)
 |Russian Cossack
@@ -94,6 +95,7 @@
 |English Man-O-War| [War galleon by aaglo](https://forums.civfanatics.com/threads/new-units-golden-hind-english-war-galleon.79997/)
 |American F-15
 |Viking Berserker| [Dark Ages Saxon axeman by Sandris]( https://forums.civfanatics.com/resources/german-units-part-3.11506/)
+| | [Norse axeman by Bjornlo](https://forums.civfanatics.com/resources/norse-axeman.2776/)
 |Spanish Conquistador
 |Mongolian Keshik
 |Arabian Ansar Warrior| [Umayyad horseman by Sandris]( https://forums.civfanatics.com/resources/desert-wind-arabian-units-part-i.10732/)
