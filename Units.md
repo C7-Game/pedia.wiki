@@ -25,9 +25,11 @@
 |Guerilla| [Separatist European guerilla by utahjazz7]( https://forums.civfanatics.com/threads/the-unit-library.22289/page-30#post-813863)
 |Crusader| [Black Hospitaller Swordsman by Vuldacon & utahjazz7](https://forums.civfanatics.com/resources/black-hospitaller-swordsman.22144/)
 |Paratrooper | [US LRRP by Gary Childress](https://forums.civfanatics.com/resources/us-lrrp-detachment.17159/) | not sure if this one has civ colors
-|TOW Infantry
+| | [Generic paratrooper by ShiroKobbure](https://forums.civfanatics.com/resources/generic-paratrooper.21037/)
+|TOW Infantry | [Generic machine gunner by ShiroKobbure](https://forums.civfanatics.com/resources/generic-machine-gunner.19428/) | not TOW, not sure there are any specifically, but a great unit and notably a duo like the original
+| | [RPG infantry by NavyDawg](https://forums.civfanatics.com/resources/rpg-infantry.4855/) | the only rocket-armed infantry I could find
 ||**Mounted Units**
-|Chariot
+|Chariot | [Thracian chariot by register](https://forums.civfanatics.com/resources/bronze-age-chariots-iii.24215/)
 |Horseman | [European horse spearman by Micaelus](https://forums.civfanatics.com/resources/european-horse-spearman.9822/) | A bit late style, and explicitly matches embryodead's spearman that I have down for (medieval) pikeman
 | | [Early iron age Germanic horseman by Sandris](https://forums.civfanatics.com/resources/german-units-part-1.11504/)
 | | [LOTR Rohirrim by utahjazz7](https://forums.civfanatics.com/resources/lotr-rohirrim.1489/) | Also a bit late but I love it
