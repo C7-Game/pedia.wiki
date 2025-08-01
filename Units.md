@@ -18,7 +18,8 @@
 |Pikeman| ["Elf" spearman by utahjazz7]( https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/)
 | | [European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
 |Longbowman| [longbowman by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/) |
-|Musketman | [Generic musketman by Sandris](https://forums.civfanatics.com/resources/renaissance-musketmen-pack-1.9172/)
+|Musketman | [Generic musketman by Sandris](https://forums.civfanatics.com/resources/renaissance-musketmen-pack-1.9172/) | more of an arquebusier but very similar to the original
+| | [French guard fusilier, 1700](https://forums.civfanatics.com/resources/french-riflemen-part-i.8920/) | a later option
 |Rifleman| [French rifleman 1890 by Sandris](https://forums.civfanatics.com/resources/french-riflemen-part-i.8920/)
 |Infantry| [US infantry later by imperator1961](https://forums.civfanatics.com/resources/world-in-flame-ww1-u-s-a.18711/)
 |Medieval Infantry| [Dark Ages Goths swordsman by Sandris](https://forums.civfanatics.com/resources/german-units-part-3.11506/) | looks like an upgrade to utah's swordsman 
@@ -36,7 +37,7 @@
 | | [LOTR Rohirrim by utahjazz7](https://forums.civfanatics.com/resources/lotr-rohirrim.1489/) | Also a bit late but I love it
 |Knight| [Arthurian knight by Kindred72](https://forums.civfanatics.com/threads/new-unit-s-arthurian-knights.56627/) | 
 | | [Serbian horseman by Micaelus](https://forums.civfanatics.com/resources/serbian-horseman.9577/)
-|Cavalry| something from [Napoleonica set by Sandris](https://forums.civfanatics.com/threads/napoleonica-powder-smoke-over-europe.320579/)
+|Cavalry| [British Dragoon 1750 by Sandris](https://forums.civfanatics.com/resources/british-18th-century-pack-north-america-part-1.9544/)
 |Ancient Cavalry| [Oscan Companion by utahjazz7](https://forums.civfanatics.com/threads/oscan-companion-horseman-december-26-2004.108353/)
 ||**Mechanical Units**
 |Tank
