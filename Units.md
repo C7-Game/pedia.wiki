@@ -39,13 +39,13 @@
 |Ancient Cavalry| [Oscan Companion by utahjazz7](https://forums.civfanatics.com/threads/oscan-companion-horseman-december-26-2004.108353/)
 ||**Mechanical Units**
 |Tank
-|Mech Infantry
+|Mech Infantry | [Generic IFV by gwendoline](https://forums.civfanatics.com/resources/generic-ifv.21877/)
 |Modern Armor
 |Catapult | [Dark ages onager by imperator1961](https://forums.civfanatics.com/resources/medieval-western-siege-weapons.16384/)
 |Cannon | [French artillery 17th C by imperator1961](https://forums.civfanatics.com/resources/european-wars-the-french-mid-16th-c-mid-18th-c.12459/)
 |Artillery
 |Radar Artillery
-|Cruise Missile
+|Cruise Missile | [Guided cruise missiles by gwendoline](https://forums.civfanatics.com/resources/guided-cruise-missiles.31211/) | just pick one
 |Tactical Nuke
 |ICBM
 |Trebuchet | [Medieval trebuchet by imperator1961](https://forums.civfanatics.com/resources/western-siege-weapons-ii.16385/)
@@ -71,7 +71,7 @@
 ||**Air Units**
 |Fighter
 |Bomber
-|Helicopter
+|Helicopter | [Black Hawk by gwendoline](https://forums.civfanatics.com/resources/black-hawk-and-sea-hawk.30882/)
 |Jet Fighter
 |Stealth Fighter
 |Stealth Bomber
