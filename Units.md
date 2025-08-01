@@ -29,9 +29,9 @@
 ||**Mounted Units**
 |Chariot
 |Horseman | [European horse spearman by Micaelus](https://forums.civfanatics.com/resources/european-horse-spearman.9822/) | A bit late style, and explicitly matches embryodead's spearman that I have down for (medieval) pikeman
-| | [Early Italic horseman by Sandris](https://forums.civfanatics.com/threads/rome-sweet-rome-oct-23-2008.296475/#post-7376797)
+| | [Early iron age Germanic horseman by Sandris](https://forums.civfanatics.com/resources/german-units-part-1.11504/)
 | | [LOTR Rohirrim by utahjazz7](https://forums.civfanatics.com/resources/lotr-rohirrim.1489/) | Also a bit late but I love it
-|Knight| <img width="122" height="125" alt="image" src="https://github.com/user-attachments/assets/66c778a8-d78a-4c07-a647-02b00f08b689" /> | WHERE IS THIS UNIT FROM??
+|Knight| [Arthurian knight by Kindred72](https://forums.civfanatics.com/threads/new-unit-s-arthurian-knights.56627/) | 
 | | [Serbian horseman by Micaelus](https://forums.civfanatics.com/resources/serbian-horseman.9577/)
 |Cavalry| something from [Napoleonica set by Sandris](https://forums.civfanatics.com/threads/napoleonica-powder-smoke-over-europe.320579/)
 |Ancient Cavalry| [Oscan Companion by utahjazz7](https://forums.civfanatics.com/threads/oscan-companion-horseman-december-26-2004.108353/)
