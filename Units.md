@@ -10,15 +10,16 @@
 |Marine| [French Marine by ShiroKobbure](https://forums.civfanatics.com/resources/french-marine.25325/) | more unique look vs other modern infantry
 | | [SAW gunner by NavyDawg](https://forums.civfanatics.com/resources/saw-gunner.3850/)
 |Modern Paratrooper| [Modern infantry by Balou](https://forums.civfanatics.com/resources/modern-infantry.717/) | Download airdrop animation separately 
-|Warrior| [Mediterranean stone age tribal warrior by Sandris]( https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/) | any of these would do but Med looks most neutral
+|Warrior| [Mediterranean stone age tribal warrior by Sandris](https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/) | any of these would do but Med looks most neutral
 |Archer| [Aztec peasant archer by Ares de Borg](https://forums.civfanatics.com/resources/aztec-peasant-archer.8828/)
 |Spearman| [European spearman by utahjazz7](https://forums.civfanatics.com/resources/european-spearman.1531/) | Matches his swordsman, scout
+| | [Ancient Iberian/Spanish spearman by Sandris](https://forums.civfanatics.com/resources/iberian-spanish-unit-pack.9971/)
 |Swordsman| [European swordsman by utahjazz7](https://forums.civfanatics.com/threads/new-unit-european-swordsman.43266/) | Matches his spearman, scout, but is it too medieval?
 |Pikeman| ["Elf" spearman by utahjazz7]( https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/)
 | | [European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
 |Longbowman| [longbowman by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/) |
-|Musketman | something from a European set by Sandris
-|Rifleman| something from [Napoleonica set by Sandris](https://forums.civfanatics.com/threads/napoleonica-powder-smoke-over-europe.320579/)
+|Musketman | [Generic musketman by Sandris](https://forums.civfanatics.com/resources/renaissance-musketmen-pack-1.9172/)
+|Rifleman| [French rifleman 1890 by Sandris](https://forums.civfanatics.com/resources/french-riflemen-part-i.8920/)
 |Infantry| [US infantry later by imperator1961](https://forums.civfanatics.com/resources/world-in-flame-ww1-u-s-a.18711/)
 |Medieval Infantry| [Dark Ages Goths swordsman by Sandris](https://forums.civfanatics.com/resources/german-units-part-3.11506/) | looks like an upgrade to utah's swordsman 
 | | [Serbian swordsman by Micaelus](https://forums.civfanatics.com/resources/serbian-regular-swordsman.8826/)
@@ -93,6 +94,7 @@
 |Chinese Rider| [Han horse spearman by Sandris]( https://forums.civfanatics.com/resources/chinese-ancient-units.10620/) | Any from this set might work but this one looks the most like the Rider. A horse archer would be interesting but the unit requires iron.
 |Iroquois Mounted Warrior
 |French Musketeer | [Musketeer de la Garde by imperator1961](https://forums.civfanatics.com/resources/european-wars-the-french-mid-16th-c-mid-18th-c.12459/)
+| | [French musketman by Sandris](https://forums.civfanatics.com/resources/renaissance-musketmen-pack-1.9172/)
 |Japanese Samurai
 |Indian War Elephant| [Early Rajput elephant by Balam-Agab](https://forums.civfanatics.com/threads/empires-of-the-east-rajputs.538271/)
 |Russian Cossack
