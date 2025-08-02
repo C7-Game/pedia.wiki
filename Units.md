@@ -42,17 +42,18 @@
 ||**Mechanical Units**
 |Tank
 |Mech Infantry | [Generic IFV by gwendoline](https://forums.civfanatics.com/resources/generic-ifv.21877/)
-|Modern Armor
-|Catapult | [Dark ages onager by imperator1961](https://forums.civfanatics.com/resources/medieval-western-siege-weapons.16384/)
+|Modern Armor | [Main Battle Tank III by gwendoline](https://forums.civfanatics.com/resources/main-battle-tank-iii.17140/)
+|Catapult | [Dark ages onager by imperator1961](https://forums.civfanatics.com/resources/medieval-western-siege-weapons.16384/) | too medieval
 |Cannon | [French artillery 17th C by imperator1961](https://forums.civfanatics.com/resources/european-wars-the-french-mid-16th-c-mid-18th-c.12459/)
-|Artillery
-|Radar Artillery
+|Artillery | [Modern howitzer by gwendoline](https://forums.civfanatics.com/resources/modern-howitzer.22005/) | too modern
+|Radar Artillery | [Anti-tank vehicle I by gwendoline](https://forums.civfanatics.com/resources/anti-tank-vehicle-i.21974/) | I know, but it has rockets
+| | [M87 Orkan by gwendoline](https://forums.civfanatics.com/resources/m-87-orkan.26236/)
 |Cruise Missile | [Guided cruise missiles by gwendoline](https://forums.civfanatics.com/resources/guided-cruise-missiles.31211/) | just pick one
 |Tactical Nuke
 |ICBM
 |Trebuchet | [Medieval trebuchet by imperator1961](https://forums.civfanatics.com/resources/western-siege-weapons-ii.16385/)
 |Flak
-|Mobile SAM
+|Mobile SAM | [Anti-aircraft vehicle II by gwendoline](https://forums.civfanatics.com/resources/anti-aircraft-vehicle-ii.21972/)
 ||**Sea Units**
 |Galley| [Phoenician bireme by aaglo]( https://forums.civfanatics.com/threads/new-unit-phoenician-bireme.88349/) |
 |Caravel| [Cog by aaglo](https://forums.civfanatics.com/threads/unit-update-cog-kogge.80574/)
@@ -73,17 +74,18 @@
 ||**Air Units**
 |Fighter
 |Bomber
-|Helicopter | [Black Hawk by gwendoline](https://forums.civfanatics.com/resources/black-hawk-and-sea-hawk.30882/)
+|Helicopter| [EC365 by gwendoline](https://forums.civfanatics.com/resources/ec635.21950/)
 |Jet Fighter
 |Stealth Fighter
 |Stealth Bomber
 ||**Special Units**
 |Military Leader | [Duelist alt version by ruby_sauce](https://forums.civfanatics.com/threads/new-unit-duelist-nov-28-2013.515573/#post-12924833)
-|Scientific Leader | [Preacher by ShiroKobbure](https://forums.civfanatics.com/resources/preacher.23312/) | could pass as a professor...
-|Army | [Roman army by Kinboat](https://forums.civfanatics.com/threads/new-unit-roman-army-3-21-04.82525/) 
+|Scientific Leader | [Hellenic priest by ShiroKobbure](https://forums.civfanatics.com/resources/hellenic-priest.23302/) | ancient era specific?
+| | [Preacher by ShiroKobbure](https://forums.civfanatics.com/resources/preacher.23312/) | could pass as an old timey professor...
+|Army | [Roman army by Kinboat](https://forums.civfanatics.com/threads/new-unit-roman-army-3-21-04.82525/) | era specific?
 | | [Rashidun army by ronning](https://forums.civfanatics.com/resources/rashidun-army.23731/) | He made a lot of these, this one is boring but certainly generic
-|Princess
 |King| [Mr T by Plotinus]( https://forums.civfanatics.com/resources/mr-t.7552/) | We have to have _some_ fun with this...
+|Princess| [Longhorn steer by Vuldacon](https://forums.civfanatics.com/threads/new-unit-longhorn-steer-february-16-2014.521156/ | you heard me
 ||**Civ Unique Units**
 |Aztec Jaguar Warrior| [Jaguar warrior by utahjazz7]( https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/)
 |Babylonian Bowman| [Late Babylonian archer by register]( https://forums.civfanatics.com/resources/babylonian-unit-pack.23834/)
@@ -102,7 +104,7 @@
 |German Panzer
 |English Man-O-War| [War galleon by aaglo](https://forums.civfanatics.com/threads/new-units-golden-hind-english-war-galleon.79997/)
 | | [Ship of the line by Orthanc](https://forums.civfanatics.com/resources/ship-of-the-line.5934/)
-|American F-15
+|American F-15| [F-15E Strike Eagle (USAF) by TopGun](https://forums.civfanatics.com/resources/mcdonnell-douglas-f-15e-strike-eagle-usaf.15506/)
 |Viking Berserker| [Dark Ages Saxon axeman by Sandris]( https://forums.civfanatics.com/resources/german-units-part-3.11506/)
 | | [Norse axeman by Bjornlo](https://forums.civfanatics.com/resources/norse-axeman.2776/)
 |Spanish Conquistador
