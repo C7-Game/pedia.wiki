@@ -2,19 +2,19 @@
 | ------------- | ------------- | ------------- |
 ||**Foot Units**
 |~~Settler~~| Carthaginian settler by Plotinus | Integrated
-|Worker| [Carthaginian worker by Plotinus]( https://forums.civfanatics.com/resources/carthaginian-worker.15766/) |
+|Worker| *[Carthaginian worker by Plotinus]( https://forums.civfanatics.com/resources/carthaginian-worker.15766/) |
 | | [Industrial worker by ShiroKobbure](https://forums.civfanatics.com/resources/industrial-worker.25305/) | industrial era specific
 | | [Modern worker by ShiroKobbure](https://forums.civfanatics.com/resources/modern-worker.21043/) | modern era specific
-|Scout| [European scout by utahjazz7]( https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/) | Matches his swordsman, spearman
+|Scout| *[European scout by utahjazz7]( https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/) | Matches his swordsman, spearman
 |Explorer| [German explorer by Virote_Considon](https://forums.civfanatics.com/resources/german-explorer.15986/) | Niche, but not a lot of explorer units to be found
 |Marine| [French Marine by ShiroKobbure](https://forums.civfanatics.com/resources/french-marine.25325/) | more unique look vs other modern infantry
 | | [SAW gunner by NavyDawg](https://forums.civfanatics.com/resources/saw-gunner.3850/)
 |Modern Paratrooper| [Modern infantry by Balou](https://forums.civfanatics.com/resources/modern-infantry.717/) | Download airdrop animation separately 
-|Warrior| [Mediterranean stone age tribal warrior by Sandris](https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/) | any of these would do but Med looks most neutral
-|Archer| [Chichimeca Archer by ShiroKobbure](https://forums.civfanatics.com/resources/enemies-of-the-aztecs.25810/) | the least distinctly cultural ancient archer I could find, and the animal hide is a nice callback to the Firaxis swordsman
-|Spearman| [European spearman by utahjazz7](https://forums.civfanatics.com/resources/european-spearman.1531/) | Matches his swordsman, scout
+|Warrior| *[Mediterranean stone age tribal warrior by Sandris](https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/) | any of these would do but Med looks most neutral
+|Archer| *[Chichimeca Archer by ShiroKobbure](https://forums.civfanatics.com/resources/enemies-of-the-aztecs.25810/) | the least distinctly cultural ancient archer I could find, and the animal hide is a nice callback to the Firaxis swordsman
+|Spearman| *[European spearman by utahjazz7](https://forums.civfanatics.com/resources/european-spearman.1531/) | Matches his swordsman, scout
 | | [Ancient Iberian/Spanish spearman by Sandris](https://forums.civfanatics.com/resources/iberian-spanish-unit-pack.9971/)
-|Swordsman| [European swordsman by utahjazz7](https://forums.civfanatics.com/threads/new-unit-european-swordsman.43266/) | Matches his spearman, scout, but is it too medieval?
+|Swordsman| *[European swordsman by utahjazz7](https://forums.civfanatics.com/threads/new-unit-european-swordsman.43266/) | Matches his spearman, scout, but is it too medieval?
 |Pikeman| ["Elf" spearman by utahjazz7]( https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/)
 | | [European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
 |Longbowman| [longbowman by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/) |
@@ -31,7 +31,7 @@
 |TOW Infantry | [Generic machine gunner by ShiroKobbure](https://forums.civfanatics.com/resources/generic-machine-gunner.19428/) | not TOW, not sure there are any specifically, but a great unit and notably a duo like the original
 | | [RPG infantry by NavyDawg](https://forums.civfanatics.com/resources/rpg-infantry.4855/) | the only rocket-armed infantry I could find
 ||**Mounted Units**
-|Chariot | [Thracian chariot by register](https://forums.civfanatics.com/resources/bronze-age-chariots-iii.24215/)
+|Chariot | *[Thracian chariot by register](https://forums.civfanatics.com/resources/bronze-age-chariots-iii.24215/)
 |Horseman | [European horse spearman by Micaelus](https://forums.civfanatics.com/resources/european-horse-spearman.9822/) | A bit late style, and explicitly matches embryodead's spearman that I have down for (medieval) pikeman
 | | [Early iron age Germanic horseman by Sandris](https://forums.civfanatics.com/resources/german-units-part-1.11504/)
 | | [LOTR Rohirrim by utahjazz7](https://forums.civfanatics.com/resources/lotr-rohirrim.1489/) | Also a bit late but I love it
@@ -55,7 +55,7 @@
 |Flak
 |Mobile SAM | [Anti-aircraft vehicle II by gwendoline](https://forums.civfanatics.com/resources/anti-aircraft-vehicle-ii.21972/)
 ||**Sea Units**
-|Galley| [Phoenician bireme by aaglo]( https://forums.civfanatics.com/threads/new-unit-phoenician-bireme.88349/) |
+|Galley| *[Phoenician bireme by aaglo]( https://forums.civfanatics.com/threads/new-unit-phoenician-bireme.88349/) |
 |Caravel| [Cog by aaglo](https://forums.civfanatics.com/threads/unit-update-cog-kogge.80574/)
 |Frigate| [Heavy Frigate by aaglo](https://forums.civfanatics.com/resources/heavy-frigate.23722/)
 |Galleon| [East Indiaman by Orthanc](https://forums.civfanatics.com/threads/new-unit-east-indiaman.115650/#post-2664634)
@@ -69,7 +69,7 @@
 |Nuclear Submarine
 |Privateer| [Pirate frigate by aaglo](https://forums.civfanatics.com/threads/new-unit-pirate-frigate-jan-29th-2005.110905/) | maybe too large and late for the role
 |Cruiser
-|Curragh| [Minoan galley by aaglo](https://forums.civfanatics.com/threads/minoan-galley-sep-16th-2005.128865/)
+|Curragh| *[Minoan galley by aaglo](https://forums.civfanatics.com/threads/minoan-galley-sep-16th-2005.128865/)
 | | [Polynesian voyaging canoe by embryodead](https://forums.civfanatics.com/threads/new-unit-polynesian-voyaging-canoe.40907/) | Both are oddly specific, but there are very few primitive boat units that are not conversions
 ||**Air Units**
 |Fighter
