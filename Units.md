@@ -16,16 +16,16 @@
 | | [Ancient Iberian/Spanish spearman by Sandris](https://forums.civfanatics.com/resources/iberian-spanish-unit-pack.9971/)
 |Swordsman| *[European swordsman by utahjazz7](https://forums.civfanatics.com/threads/new-unit-european-swordsman.43266/) | Matches his spearman, scout, but is it too medieval?
 |Pikeman| ["Elf" spearman by utahjazz7]( https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/)
-| | [European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
-|Longbowman| [longbowman by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/) |
+| | *[European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
+|Longbowman| *[longbowman by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/) |
 |Musketman | [Generic musketman by Sandris](https://forums.civfanatics.com/resources/renaissance-musketmen-pack-1.9172/) | more of an arquebusier but very similar to the original
 | | [French guard fusilier, 1700](https://forums.civfanatics.com/resources/french-riflemen-part-i.8920/) | a later option
 |Rifleman| [French rifleman 1890 by Sandris](https://forums.civfanatics.com/resources/french-riflemen-part-i.8920/)
 |Infantry| [US infantry later by imperator1961](https://forums.civfanatics.com/resources/world-in-flame-ww1-u-s-a.18711/)
-|Medieval Infantry| [Dark Ages Goths swordsman by Sandris](https://forums.civfanatics.com/resources/german-units-part-3.11506/) | looks like an upgrade to utah's swordsman 
+|Medieval Infantry| *[Dark Ages Goths swordsman by Sandris](https://forums.civfanatics.com/resources/german-units-part-3.11506/) | looks like an upgrade to utah's swordsman 
 | | [Serbian swordsman by Micaelus](https://forums.civfanatics.com/resources/serbian-regular-swordsman.8826/)
 |Guerilla| [Separatist European guerilla by utahjazz7]( https://forums.civfanatics.com/threads/the-unit-library.22289/page-30#post-813863)
-|Crusader| [Black Hospitaller Swordsman by Vuldacon & utahjazz7](https://forums.civfanatics.com/resources/black-hospitaller-swordsman.22144/)
+|Crusader| *[Black Hospitaller Swordsman by Vuldacon & utahjazz7](https://forums.civfanatics.com/resources/black-hospitaller-swordsman.22144/)
 |Paratrooper | [US LRRP by Gary Childress](https://forums.civfanatics.com/resources/us-lrrp-detachment.17159/) | not sure if this one has civ colors
 | | [Generic paratrooper by ShiroKobbure](https://forums.civfanatics.com/resources/generic-paratrooper.21037/)
 |TOW Infantry | [Generic machine gunner by ShiroKobbure](https://forums.civfanatics.com/resources/generic-machine-gunner.19428/) | not TOW, not sure there are any specifically, but a great unit and notably a duo like the original
@@ -38,7 +38,7 @@
 |Knight| [Arthurian knight by Kindred72](https://forums.civfanatics.com/threads/new-unit-s-arthurian-knights.56627/) | 
 | | [Serbian horseman by Micaelus](https://forums.civfanatics.com/resources/serbian-horseman.9577/)
 |Cavalry| [British Dragoon 1750 by Sandris](https://forums.civfanatics.com/resources/british-18th-century-pack-north-america-part-1.9544/)
-|Ancient Cavalry| [Oscan Companion by utahjazz7](https://forums.civfanatics.com/threads/oscan-companion-horseman-december-26-2004.108353/)
+|Ancient Cavalry| *[Oscan Companion by utahjazz7](https://forums.civfanatics.com/threads/oscan-companion-horseman-december-26-2004.108353/)
 ||**Mechanical Units**
 |Tank
 |Mech Infantry | [Generic IFV by gwendoline](https://forums.civfanatics.com/resources/generic-ifv.21877/)
@@ -51,7 +51,7 @@
 |Cruise Missile | [Guided cruise missiles by gwendoline](https://forums.civfanatics.com/resources/guided-cruise-missiles.31211/) | just pick one
 |Tactical Nuke
 |ICBM
-|Trebuchet | [Medieval trebuchet by imperator1961](https://forums.civfanatics.com/resources/western-siege-weapons-ii.16385/)
+|Trebuchet | *[Medieval trebuchet by imperator1961](https://forums.civfanatics.com/resources/western-siege-weapons-ii.16385/)
 |Flak
 |Mobile SAM | [Anti-aircraft vehicle II by gwendoline](https://forums.civfanatics.com/resources/anti-aircraft-vehicle-ii.21972/)
 ||**Sea Units**
