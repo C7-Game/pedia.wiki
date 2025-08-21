@@ -11,7 +11,7 @@
 | | [SAW gunner by NavyDawg](https://forums.civfanatics.com/resources/saw-gunner.3850/)
 |Modern Paratrooper| [Modern infantry by Balou](https://forums.civfanatics.com/resources/modern-infantry.717/) | Download airdrop animation separately 
 |Warrior| [Mediterranean stone age tribal warrior by Sandris](https://forums.civfanatics.com/resources/re-scaled-tribal-units-part-1.11491/) | any of these would do but Med looks most neutral
-|Archer| [Aztec peasant archer by Ares de Borg](https://forums.civfanatics.com/resources/aztec-peasant-archer.8828/)
+|Archer| [Chichimeca Archer by ShiroKobbure](https://forums.civfanatics.com/resources/enemies-of-the-aztecs.25810/) | the least distinctly cultural ancient archer I could find, and the animal hide is a nice callback to the Firaxis swordsman
 |Spearman| [European spearman by utahjazz7](https://forums.civfanatics.com/resources/european-spearman.1531/) | Matches his swordsman, scout
 | | [Ancient Iberian/Spanish spearman by Sandris](https://forums.civfanatics.com/resources/iberian-spanish-unit-pack.9971/)
 |Swordsman| [European swordsman by utahjazz7](https://forums.civfanatics.com/threads/new-unit-european-swordsman.43266/) | Matches his spearman, scout, but is it too medieval?
