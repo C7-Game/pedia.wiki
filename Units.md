@@ -15,15 +15,15 @@
 |Spearman| *[European spearman by utahjazz7](https://forums.civfanatics.com/resources/european-spearman.1531/) | Matches his swordsman, scout
 | | [Ancient Iberian/Spanish spearman by Sandris](https://forums.civfanatics.com/resources/iberian-spanish-unit-pack.9971/)
 |Swordsman| *[European swordsman by utahjazz7](https://forums.civfanatics.com/threads/new-unit-european-swordsman.43266/) | Matches his spearman, scout, but is it too medieval?
-|Pikeman| ["Elf" spearman by utahjazz7]( https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/)
-| | *[European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
+|Pikeman| *["Elf" spearman by utahjazz7]( https://forums.civfanatics.com/threads/new-units-3-elves-for-lotm-or-medieval-december-21-2005.148981/)
+| | [European spearman by embryodead]( https://forums.civfanatics.com/resources/medieval-spearman.29976/) |
 |Longbowman| *[longbowman by utahjazz7]( https://forums.civfanatics.com/threads/new-unit-longbowman-march-11-2005.114067/) |
-|Musketman | [Generic musketman by Sandris](https://forums.civfanatics.com/resources/renaissance-musketmen-pack-1.9172/) | more of an arquebusier but very similar to the original
+|Musketman | *[Generic musketman by Sandris](https://forums.civfanatics.com/resources/renaissance-musketmen-pack-1.9172/) | more of an arquebusier but very similar to the original
 | | [French guard fusilier, 1700](https://forums.civfanatics.com/resources/french-riflemen-part-i.8920/) | a later option
 |Rifleman| [French rifleman 1890 by Sandris](https://forums.civfanatics.com/resources/french-riflemen-part-i.8920/)
 |Infantry| [US infantry later by imperator1961](https://forums.civfanatics.com/resources/world-in-flame-ww1-u-s-a.18711/)
-|Medieval Infantry| *[Dark Ages Goths swordsman by Sandris](https://forums.civfanatics.com/resources/german-units-part-3.11506/) | looks like an upgrade to utah's swordsman 
-| | [Serbian swordsman by Micaelus](https://forums.civfanatics.com/resources/serbian-regular-swordsman.8826/)
+|Medieval Infantry| [Dark Ages Goths swordsman by Sandris](https://forums.civfanatics.com/resources/german-units-part-3.11506/) | looks like an upgrade to utah's swordsman 
+| | *[Serbian swordsman by Micaelus](https://forums.civfanatics.com/resources/serbian-regular-swordsman.8826/)
 |Guerilla| [Separatist European guerilla by utahjazz7]( https://forums.civfanatics.com/threads/the-unit-library.22289/page-30#post-813863)
 |Crusader| *[Black Hospitaller Swordsman by Vuldacon & utahjazz7](https://forums.civfanatics.com/resources/black-hospitaller-swordsman.22144/)
 |Paratrooper | [US LRRP by Gary Childress](https://forums.civfanatics.com/resources/us-lrrp-detachment.17159/) | not sure if this one has civ colors
@@ -32,19 +32,19 @@
 | | [RPG infantry by NavyDawg](https://forums.civfanatics.com/resources/rpg-infantry.4855/) | the only rocket-armed infantry I could find
 ||**Mounted Units**
 |Chariot | *[Thracian chariot by register](https://forums.civfanatics.com/resources/bronze-age-chariots-iii.24215/)
-|Horseman | [European horse spearman by Micaelus](https://forums.civfanatics.com/resources/european-horse-spearman.9822/) | A bit late style, and explicitly matches embryodead's spearman that I have down for (medieval) pikeman
+|Horseman | *[European horse spearman by Micaelus](https://forums.civfanatics.com/resources/european-horse-spearman.9822/) | A bit late style, and explicitly matches embryodead's spearman that I have down for (medieval) pikeman
 | | [Early iron age Germanic horseman by Sandris](https://forums.civfanatics.com/resources/german-units-part-1.11504/)
 | | [LOTR Rohirrim by utahjazz7](https://forums.civfanatics.com/resources/lotr-rohirrim.1489/) | Also a bit late but I love it
 |Knight| [Arthurian knight by Kindred72](https://forums.civfanatics.com/threads/new-unit-s-arthurian-knights.56627/) | 
-| | [Serbian horseman by Micaelus](https://forums.civfanatics.com/resources/serbian-horseman.9577/)
-|Cavalry| [British Dragoon 1750 by Sandris](https://forums.civfanatics.com/resources/british-18th-century-pack-north-america-part-1.9544/)
+| | *[Serbian horseman by Micaelus](https://forums.civfanatics.com/resources/serbian-horseman.9577/)
+|Cavalry| *[British Dragoon 1750 by Sandris](https://forums.civfanatics.com/resources/british-18th-century-pack-north-america-part-1.9544/)
 |Ancient Cavalry| *[Oscan Companion by utahjazz7](https://forums.civfanatics.com/threads/oscan-companion-horseman-december-26-2004.108353/)
 ||**Mechanical Units**
 |Tank
 |Mech Infantry | [Generic IFV by gwendoline](https://forums.civfanatics.com/resources/generic-ifv.21877/)
 |Modern Armor | [Main Battle Tank III by gwendoline](https://forums.civfanatics.com/resources/main-battle-tank-iii.17140/)
-|Catapult | [Dark ages onager by imperator1961](https://forums.civfanatics.com/resources/medieval-western-siege-weapons.16384/) | too medieval
-|Cannon | [French artillery 17th C by imperator1961](https://forums.civfanatics.com/resources/european-wars-the-french-mid-16th-c-mid-18th-c.12459/)
+|Catapult | *[Dark ages onager by imperator1961](https://forums.civfanatics.com/resources/medieval-western-siege-weapons.16384/) | too medieval
+|Cannon | *[French artillery 17th C by imperator1961](https://forums.civfanatics.com/resources/european-wars-the-french-mid-16th-c-mid-18th-c.12459/)
 |Artillery | [Modern howitzer by gwendoline](https://forums.civfanatics.com/resources/modern-howitzer.22005/) | too modern
 |Radar Artillery | [Anti-tank vehicle I by gwendoline](https://forums.civfanatics.com/resources/anti-tank-vehicle-i.21974/) | I know, but it has rockets
 | | [M87 Orkan by gwendoline](https://forums.civfanatics.com/resources/m-87-orkan.26236/)
@@ -56,7 +56,7 @@
 |Mobile SAM | [Anti-aircraft vehicle II by gwendoline](https://forums.civfanatics.com/resources/anti-aircraft-vehicle-ii.21972/)
 ||**Sea Units**
 |Galley| *[Phoenician bireme by aaglo]( https://forums.civfanatics.com/threads/new-unit-phoenician-bireme.88349/) |
-|Caravel| [Cog by aaglo](https://forums.civfanatics.com/threads/unit-update-cog-kogge.80574/)
+|Caravel| *[Cog by aaglo](https://forums.civfanatics.com/threads/unit-update-cog-kogge.80574/)
 |Frigate| [Heavy Frigate by aaglo](https://forums.civfanatics.com/resources/heavy-frigate.23722/)
 |Galleon| [East Indiaman by Orthanc](https://forums.civfanatics.com/threads/new-unit-east-indiaman.115650/#post-2664634)
 |Ironclad
