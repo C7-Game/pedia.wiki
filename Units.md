@@ -68,6 +68,7 @@
 |AEGIS Cruiser
 |Nuclear Submarine
 |Privateer| [Pirate frigate by aaglo](https://forums.civfanatics.com/threads/new-unit-pirate-frigate-jan-29th-2005.110905/) | maybe too large and late for the role
+| | [Pirate ship by Orthanc](https://forums.civfanatics.com/resources/pirate-ship.2091/) | looks like the Cog
 |Cruiser
 |Curragh| *[Minoan galley by aaglo](https://forums.civfanatics.com/threads/minoan-galley-sep-16th-2005.128865/)
 | | [Polynesian voyaging canoe by embryodead](https://forums.civfanatics.com/threads/new-unit-polynesian-voyaging-canoe.40907/) | Both are oddly specific, but there are very few primitive boat units that are not conversions
