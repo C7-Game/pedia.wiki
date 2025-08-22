@@ -86,7 +86,7 @@
 |Army | [Roman army by Kinboat](https://forums.civfanatics.com/threads/new-unit-roman-army-3-21-04.82525/) | era specific?
 | | [Rashidun army by ronning](https://forums.civfanatics.com/resources/rashidun-army.23731/) | He made a lot of these, this one is boring but certainly generic
 |King| [Mr T by Plotinus]( https://forums.civfanatics.com/resources/mr-t.7552/) | We have to have _some_ fun with this...
-|Princess| [Longhorn steer by Vuldacon](https://forums.civfanatics.com/threads/new-unit-longhorn-steer-february-16-2014.521156/ | you heard me
+|Princess| [Longhorn steer by Vuldacon](https://forums.civfanatics.com/threads/new-unit-longhorn-steer-february-16-2014.521156/) | you heard me
 ||**Civ Unique Units**
 |Aztec Jaguar Warrior| [Jaguar warrior by utahjazz7]( https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/)
 |Babylonian Bowman| [Late Babylonian archer by register]( https://forums.civfanatics.com/resources/babylonian-unit-pack.23834/)
