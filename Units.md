@@ -6,7 +6,7 @@
 | | [Industrial worker by ShiroKobbure](https://forums.civfanatics.com/resources/industrial-worker.25305/) | industrial era specific
 | | [Modern worker by ShiroKobbure](https://forums.civfanatics.com/resources/modern-worker.21043/) | modern era specific
 |Scout| *[European scout by utahjazz7]( https://forums.civfanatics.com/threads/dyp-unit-pack-2.60275/) | Matches his swordsman, spearman
-|Explorer| [German explorer by Virote_Considon](https://forums.civfanatics.com/resources/german-explorer.15986/) | Niche, but not a lot of explorer units to be found
+|Explorer| *[German explorer by Virote_Considon](https://forums.civfanatics.com/resources/german-explorer.15986/) | Niche, but not a lot of explorer units to be found
 |Marine| [French Marine by ShiroKobbure](https://forums.civfanatics.com/resources/french-marine.25325/) | more unique look vs other modern infantry
 | | [SAW gunner by NavyDawg](https://forums.civfanatics.com/resources/saw-gunner.3850/)
 |Modern Paratrooper| [Modern infantry by Balou](https://forums.civfanatics.com/resources/modern-infantry.717/) | Download airdrop animation separately 
@@ -57,8 +57,8 @@
 ||**Sea Units**
 |Galley| *[Phoenician bireme by aaglo]( https://forums.civfanatics.com/threads/new-unit-phoenician-bireme.88349/) |
 |Caravel| *[Cog by aaglo](https://forums.civfanatics.com/threads/unit-update-cog-kogge.80574/)
-|Frigate| [Heavy Frigate by aaglo](https://forums.civfanatics.com/resources/heavy-frigate.23722/)
-|Galleon| [East Indiaman by Orthanc](https://forums.civfanatics.com/threads/new-unit-east-indiaman.115650/#post-2664634)
+|Frigate| *[Heavy Frigate by aaglo](https://forums.civfanatics.com/resources/heavy-frigate.23722/)
+|Galleon| *[East Indiaman by Orthanc](https://forums.civfanatics.com/threads/new-unit-east-indiaman.115650/#post-2664634)
 |Ironclad
 |Transport
 |Carrier
@@ -67,7 +67,7 @@
 |Battleship | [Iowa class battleship WWII by vingrjoe](https://forums.civfanatics.com/resources/iowa-class-battleship-wwii.629/)
 |AEGIS Cruiser
 |Nuclear Submarine
-|Privateer| [Pirate frigate by aaglo](https://forums.civfanatics.com/threads/new-unit-pirate-frigate-jan-29th-2005.110905/) | maybe too large and late for the role
+|Privateer| *[Pirate frigate by aaglo](https://forums.civfanatics.com/threads/new-unit-pirate-frigate-jan-29th-2005.110905/) | maybe too large and late for the role
 | | [Pirate ship by Orthanc](https://forums.civfanatics.com/resources/pirate-ship.2091/) | looks like the Cog
 |Cruiser
 |Curragh| *[Minoan galley by aaglo](https://forums.civfanatics.com/threads/minoan-galley-sep-16th-2005.128865/)
