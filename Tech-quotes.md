@@ -1,3 +1,5 @@
+These would be real-world quotes shown when a tech is discovered, as in the later games
+
 ## Ancient Times
 
 * Alphabet
