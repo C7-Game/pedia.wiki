@@ -27,11 +27,11 @@ Try to make all content to roughly similar length or no longer than the original
 
 ### Pedia entries
 
-In general and when in doubt, follow the format of the Civ3 Civilopedia. Most entries consist of 2 main parts: the summary of information relevant to the game (on the default page), and the longer more encyclopedic description page.
+In general and when in doubt, follow the format of the Civ3 Civilopedia (contents found in Text/Civilopedia.txt). Most entries consist of 2 main parts: the summary of information relevant to the game (at the top of the default page) if any, and the longer more encyclopedic description page. You do not need to write out the generated sections like unit stats, only the parts written out in the text file. Skip the Game Concepts category for now, as these may be reorganized.
 
-The summary should be a brief paragraph or two, maybe a bullet list, depending on the entry type, explaining just what the player needs to know. In many cases this will just be rephrasing the original text, but it may be helpful to provide more details: for examples of this, see the mod "2021 EXPANSION"
+The summary should be a brief paragraph or two, maybe a bullet list, depending on the entry type, explaining just what the player needs to know. In many cases this will just be rephrasing the original text, but it may be helpful to present more structured details and save the prose for the description page: for examples of this, see the mod [2021 EXPANSION](https://forums.civfanatics.com/resources/2021-expansion.28973/)
 
-For the most part, use a factual neutral tone with _occasional_ levity or 'easter egg' type references. Make it digestible and interesting. It's not a history textbook.
+For the most part, use a factual neutral tone with _occasional_ levity or 'easter egg' type references. Make it digestible and interesting for players as young as middle school. It's not a history textbook.
 
 
 ### Tech/wonder quotes
