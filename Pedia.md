@@ -1,0 +1,1 @@
+Organize all content for pedia entries under here, one page per entry
