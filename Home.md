@@ -16,6 +16,8 @@ Some additional nice to have text:
 
 * Tech/wonder quotes
 * Explanatory notes eg. for a tutorial mode
+* Expanded [city](https://forums.civfanatics.com/threads/mobilizes-city-list-library.96814/) & leader lists
+* Introductory message, perhaps per civ
 
 # How to contribute
 
