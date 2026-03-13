@@ -1,3 +1,6 @@
+UI:
+* Alternate world setup landscapes seen in Anno Domini and other modpacks (add link to standalone download if found)
+
 Terrain:
 * [Mediterranean irrigation with crops by Balthasar](https://forums.civfanatics.com/resources/mediterranean-irrigation-with-crops.18532/)
 * [pollution by Vuldacon](https://forums.civfanatics.com/resources/game-pollution.12176/)
