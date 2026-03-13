@@ -11,7 +11,7 @@ Cities:
 * [WLTKD fireworks by Vuldacon](https://forums.civfanatics.com/resources/fireworks.12970/)
 
 Palace:
-* [Babylonian palace view by register](https://discord.com/channels/909680526498082837/1326050677394374667/1397051730654396446)
+* [Babylonian palace view by register](https://forums.civfanatics.com/threads/palace-view.631427/)
 
 Misc effects:
 * [explosion with sound by Vuldacon](https://forums.civfanatics.com/resources/explosion-and-sound.11428/) (bombing/bombardment effect)
