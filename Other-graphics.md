@@ -1,3 +1,11 @@
+Artists who specifically granted us use of their work:
+* Plotinus (any graphics)
+* Rob R8XFT (anything)
+* Kyriakos (check first, for consistency)
+* Vuldacon (anything)
+* register (any units)
+* georgestow (any assets, recommends checking Mod of Modness)
+
 UI:
 * [New world setup screen by Heniu](https://forums.civfanatics.com/threads/new-world-setup-screen.107542/)
 
@@ -7,7 +15,7 @@ Terrain:
 * [volcanic eruption by Vuldacon](https://forums.civfanatics.com/resources/volcano-eruption.12154/)
 
 Cities:
-* [new series by Kyriakos](https://forums.civfanatics.com/threads/release-c7-carthage-now-available.693895/#post-16751759)
+* [new series by Kyriakos](https://forums.civfanatics.com/threads/release-c7-carthage-now-available.693895/#post-16751759) (specifically offered)
 * [WLTKD fireworks by Vuldacon](https://forums.civfanatics.com/resources/fireworks.12970/)
 
 Palace:
