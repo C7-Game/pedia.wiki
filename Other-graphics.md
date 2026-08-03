@@ -1,3 +1,5 @@
+Use this page to collect recommendations for existing usable graphics that have not yet been integrated. See [[Units]] for unit graphic recommendations. All other types can go here.
+
 Artists who specifically granted us use of their work:
 * Plotinus (any graphics)
 * Rob R8XFT (anything)
