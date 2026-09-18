@@ -82,7 +82,7 @@ Reference page with links to the entries for individual technologies. If you wri
 * Fission
 * Genetics
 * Integrated Defense
-* The Laser
+* [The Laser](https://github.com/C7-Game/pedia/wiki/The-Laser-Tech-Description)
 * Miniaturization
 * Nuclear Power
 * Recycling
