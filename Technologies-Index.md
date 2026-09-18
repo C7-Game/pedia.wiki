@@ -91,6 +91,6 @@ Reference page with links to the entries for individual technologies. If you wri
 * Satellites
 * Smart Weapons
 * [Space Flight](https://github.com/C7-Game/pedia/wiki/Space-Flight-Tech-Description)
-* Stealth
+* [Stealth](https://github.com/C7-Game/pedia/wiki/Stealth-Tech-Description)
 * [Superconductor](https://github.com/C7-Game/pedia/wiki/Superconductor-Tech-Description)
 * [Synthetic Fibres](https://github.com/C7-Game/pedia/wiki/Synthetic-Fibres-Tech-Description)
