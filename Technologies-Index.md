@@ -87,10 +87,10 @@ Reference page with links to the entries for individual technologies. If you wri
 * Nuclear Power
 * Recycling
 * Robotics
-* Rocketry
+* [Rocketry](https://github.com/C7-Game/pedia/wiki/Rocketry-Tech-Description)
 * Satellites
 * Smart Weapons
-* Space Flight
+* [Space Flight](https://github.com/C7-Game/pedia/wiki/Space-Flight-Tech-Description)
 * Stealth
-* Superconductor
-* Synthetic Fibers
+* [Superconductor](https://github.com/C7-Game/pedia/wiki/Superconductor-Tech-Description)
+* [Synthetic Fibres](https://github.com/C7-Game/pedia/wiki/Synthetic-Fibres-Tech-Description)
