@@ -15,6 +15,7 @@ Submit all content for text entries here on this wiki. Everything found in Civ3'
   * Other types of text can be combined to one page per topic, eg. [[Tech Quotes]]
   * Topics that do not have their own Civilopedia entry may be broken out into separate pages if desired, eg. [[Worker Actions Index]]
 * Link to each new page from the corresponding category index page
+* Be proactive in putting ``[[double brackets]]`` around the name of anything that should eventually be a page link, especially in index pages. GitHub will automatically make this a link to a page of the same name, which makes it very easy to find and create missing pages.
 
 ## Pedia entries
 
