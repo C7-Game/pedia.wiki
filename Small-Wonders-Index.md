@@ -1,13 +1,13 @@
-Reference page with links to the entries for individual Small Wonders. If you write an entry for a wonder, add the link here.
+Reference page with links to the entries for individual Small (National) Wonders
 
-* Apollo Program
-* Battlefield Medicine
-* Forbidden Palace
-* Heroic Epic
-* Intelligence Agency
-* Iron Works
-* Military Academy
-* The Pentagon
-* Secret Police HQ
-* Strategic Missile Defense
-* Wall Street
+* [[Apollo Program]]
+* [[Battlefield Medicine]]
+* [[Forbidden Palace]]
+* [[Heroic Epic]]
+* [[Intelligence Agency]]
+* [[Iron Works]]
+* [[Military Academy]]
+* [[The Pentagon]]
+* [[Secret Police HQ]]
+* [[Strategic Missile Defense]]
+* [[Wall Street]]
