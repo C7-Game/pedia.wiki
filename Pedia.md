@@ -13,6 +13,7 @@ Submit all content for text entries here on this wiki. Everything found in Civ3'
 * Write all articles directly in this wiki, not as files in the repository
 * One page per Pedia entry (tech, unit, resource, civ, etc), with the same title as the article, eg. [[Worker]]
   * Other types of text can be combined to one page per topic, eg. [[Tech Quotes]]
+  * Topics that do not have their own Civilopedia entry may be broken out into separate pages if desired, eg. [[Worker Actions Index]]
 * Link to each new page from the corresponding category index page
 
 ## Pedia entries
