@@ -1,4 +1,4 @@
-These are the messages the science advisor shows when hovering over techs
+These are the messages the science advisor shows when hovering over techs. For quotes shown when a tech is discovered, see [[Tech Quotes]]
 
 ## Ancient Times
 
