@@ -43,6 +43,7 @@
   * “15 years ago, the internet was an escape from the real world. Now, the real world is an escape from the internet.” - Noah Smith (mv)
 * The Manhattan Project
   * "I did not even think about that." - Albert Einstein, on the possibility of nuclear weapons (mv)
+  * "'Now I am become Death, the destroyer of worlds.' I suppose we all thought that, one way or another.” - J. Robert Oppenheimer, quoting the Bhagavad-Gia (ww)
 * The Mausoleum of Mausollos
   * “And so sepulchred in such pomp dost lie; / That kings for such a tomb would wish to die.” - John Milton (mv)
 * The Oracle
@@ -60,3 +61,31 @@
   * “Extinction is the rule. Survival is the exception.” - Carl Sagan (mv)
 * Universal Suffrage 
   * “Deeds, not words.” - Motto of the Women's Social and Political Union (mv)
+
+# Small Wonders
+
+* Apollo Program
+  * “We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard…” - John F. Kennedy (mv)
+* Battlefield Medicine
+  * “Because all the sick do not recover, therefore medicine is not an art.” - Cicero (mv)
+* Forbidden Palace
+  * “Ignoramuses are numerous in the palace.” - Sumerian proverb (mv)
+* Heroic Epic
+  * “Heroes as great have died, and yet shall fall.” - Homer, The Iliad (mv)
+  * "Rage — Goddess, sing the rage of Peleus’ son Achilles" - Homer, The Iliad tr. Robert Fagles (ww)
+* Intelligence Agency
+  * “I love rumors! Facts can be so misleading, but rumors, true or false, are often revealing.” - Staf Hans Landa, Inglourious Basterds (mv)
+  * "Intelligence agencies often keep things secret because they often violate the rule of law or good behavior" - Julian Assange (ww)
+* Iron Works
+  * “Life without industry is guilt, and industry without art is brutality.” - John Ruskin (mv)
+* Military Academy
+  * “Leadership is not a gift at birth; it is an award for growing to full moral stature. It is the only prize that a man must win everyday.” - Colonel Wheeler L. Baker (mv)
+  * "Duty, Honor, Country: Those three hallowed words reverently dictate what you ought to be, what you can be, what you will be." - Gen. Douglas MacArthur (ww)
+* Secret Police HQ
+  * “Tyranny is always better organized than freedom.” - Charles Péguy
+* SDI
+  * “Take hold of shield and buckler, and stand up for mine help.” - Psalm 35:2
+* Pentagon
+  * “War is just a racket.” - Major General Smedley Butler
+* Wall Street
+  * “Wall Street is the only place that people ride to in a Rolls Royce to get advice from those who take the subway.” - Warren Buffet
