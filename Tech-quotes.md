@@ -1,4 +1,4 @@
-These would be real-world quotes shown when a tech is discovered, as in the later games
+These would be real-world quotes shown when a tech is discovered, as in the later games. For messages shown by the science advisor when navigating the tech tree, see [[Tech Blurbs]]
 
 ## Ancient Times
 
