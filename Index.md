@@ -25,3 +25,5 @@ See these pages for collections of topics from script.txt or additional text
 * [[Wonder Quotes]]
 * [[Advisor Index]]
 * [[Diplomacy Index]]
+* [[City Lists]]
+* [[Leader Lists]]
