@@ -26,3 +26,36 @@ Palace:
 Misc effects:
 * [explosion with sound by Vuldacon](https://forums.civfanatics.com/resources/explosion-and-sound.11428/) (bombing/bombardment effect)
 * [SAM missiles by Vuldacon](https://forums.civfanatics.com/resources/2-missile-sam.11106/) (air defense effect)
+
+Leaderheads
+* America
+* Arabia
+* Aztecs
+* Babylon
+* Byzantines
+* Carthage
+* Celts
+* China
+* Egypt
+* England
+* France
+* Germany
+* Greece [Alex of Macedonia by ShiroKobbure](https://forums.civfanatics.com/threads/alex-of-macedonia.129299/)
+* Hittites
+* Inca
+* India
+* Iroquois
+* Japan
+* Korea
+* Maya
+* Mongols [Attila the Run by Rob (R8XFT)](https://forums.civfanatics.com/threads/attila-the-hun-3d-animated-era-specific-leaderhead-with-pcxs-30-11-06.194651/)
+* Netherlands
+* Ottomans
+* Persia
+* Portugal
+* Rome [Julius Caesar of Rome by ShiroKobbure](https://forums.civfanatics.com/threads/julius-caesar-of-rome.267134/)
+* Russia
+* Scandinavia
+* Spain
+* Sumeria
+* Zululand
